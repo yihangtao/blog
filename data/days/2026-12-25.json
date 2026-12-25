@@ -59,7 +59,7 @@
     {
       "kind": "recon",
       "tag": "📄 精选论文",
-      "title": "Surround (Meta FAIR",
+      "title": "Surround (Meta FAIR)",
       "arxiv_id": "2612.22924",
       "summary": "核心突破：从稀疏无序透视图生成可控相机的 360° 全景视频，用点云渲染替代 Plücker rays 保持持久 3D 条件（视角转出原始视野时 360° 渲染仍保留已建点云约束），蒸馏后可 6.8 FPS 流式输出，且反哺 3DGS 重建质量显著优于透视视角方法。",
       "links": [
