@@ -4,7 +4,7 @@
     {
       "kind": "recon",
       "tag": "📄 精选论文",
-      "title": "World Labs — Martel · [Website])",
+      "title": "World Labs — Martel",
       "arxiv_id": "2612.35454",
       "summary": "核心突破：在 Atlas 自回归位姿扩散框架上直接扩展到显式 3D 几何与外观生成，通过统一 3D 资产与 RGB-D 数据的体素/体表征突破 3D 训练数据瓶颈。 亮点：单图即可层次化生成 80 米级持久 3D 世界（3DGS 或带 PBR 材质的 Mesh），并支持俯视地图控制、3D Outpainting 与无限分块拼接。",
       "links": [
@@ -21,7 +21,7 @@
     {
       "kind": "recon",
       "tag": "📄 精选论文",
-      "title": "Tencent Hunyuan — Hy-World 3 · [Website])",
+      "title": "Tencent Hunyuan — Hy-World 3",
       "arxiv_id": "2612.34622",
       "summary": "核心突破：将 HY-World 2.0 升级为「Generator（高分全景/新视角生成）+ Reconstructor（高精度几何重建）+ Composer（Coding Agent 驱动场景分解与资产编辑）」三模块闭环。 亮点：把大尺度高分辨率 3D 世界生成与 Agent 可编辑性打通，非常值得关注其下游仿真接口设计。",
       "links": [
@@ -36,9 +36,9 @@
       ]
     },
     {
-      "kind": "agent",
+      "kind": "video",
       "tag": "📄 精选论文",
-      "title": "MemAnchor) & L3G-World · [Code])",
+      "title": "MemAnchor & L3G-World",
       "arxiv_id": "2612.40151",
       "summary": "核心突破：代表了近期 Video World Model 空间记忆（Spatial Memory） 的两条最硬核路线： MemAnchor 不改架构、不增上下文 Token，直接把 3D 点库重投影的 latent memory canvas 按当前噪声步加噪并退火融合进早期去噪过程，在 MIND 第一/第三人称上把回访一致性 PSNR 分别拉高 +3.69 dB / +1.05 dB； L3G-World (KAIST) 把 VAE 隐特征直接存进 3D 高斯球（Latent 3D Gaussian Memory",
       "links": [
@@ -59,7 +59,7 @@
     {
       "kind": "recon",
       "tag": "📄 精选论文",
-      "title": "Surround (Meta FAIR) · [Code])",
+      "title": "Surround (Meta FAIR",
       "arxiv_id": "2612.22924",
       "summary": "核心突破：从稀疏无序透视图生成可控相机的 360° 全景视频，用点云渲染替代 Plücker rays 保持持久 3D 条件（视角转出原始视野时 360° 渲染仍保留已建点云约束），蒸馏后可 6.8 FPS 流式输出，且反哺 3DGS 重建质量显著优于透视视角方法。",
       "links": [
@@ -76,7 +76,7 @@
     {
       "kind": "recon",
       "tag": "📄 精选论文",
-      "title": "WorldWithin · [Website])",
+      "title": "WorldWithin",
       "arxiv_id": "2612.16406",
       "summary": "核心突破：打破「先视频生成、再事后重建」的两阶段范式，在视频 DiT 中引入可学习的 Scene Registers 与视频 Token 联合演化，并通过锚点局部解码器直接映射到统一 3DGS，配合 4 步视频扩散蒸馏实现原生世界空间生成。",
       "links": [
@@ -93,7 +93,7 @@
     {
       "kind": "recon",
       "tag": "📄 精选论文",
-      "title": "GeoFix · [Website])",
+      "title": "GeoFix",
       "arxiv_id": "2612.08438",
       "summary": "核心突破：在多视角 3D 重建基础模型的几何隐空间（而非纯 2D/视频隐空间）中做稀疏视角 3DGS 渲染修复，同时 warp 全部训练视图做像素对齐引导，在 DL3DV 测试集上将 PSNR 从 18.13 dB 大幅提升至 20.44 dB，跨域泛化（nuScenes / RE10K）全面领先。",
       "links": [
