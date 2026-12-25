@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Spatial &amp; AI Daily · Yihang Tao</title>
-  <meta name="description" content="Daily curated Spatial Video Generation, Generative 3D/4D Reconstruction, Agentic World Models arXiv papers and global AI/Agent news by Yihang Tao." />
+  <meta name="description" content="Daily Spatial Video Generation, Generative 3D/4D Reconstruction, Agentic World Models arXiv papers and Global/Chinese AI & Tech headlines by Yihang Tao." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
@@ -28,12 +28,9 @@
         </span>
       </a>
       <nav class="top-actions" aria-label="Primary links">
-        <a class="nav-pill" href="https://yihangtao.github.io/" target="_blank" rel="noopener">
-          <span>← Homepage</span>
-        </a>
+        <a class="nav-pill" href="https://yihangtao.github.io/" target="_blank" rel="noopener">← Homepage</a>
         <a class="nav-pill accent" href="https://github.com/yihangtao/Awesome-Spatial-Video-Generation" target="_blank" rel="noopener">
-          <span>Awesome Repo</span>
-          <span class="arrow">↗</span>
+          <span>Awesome Repo</span><span class="arrow">↗</span>
         </a>
         <button class="icon-btn" id="theme-toggle" type="button" title="切换浅色/深色主题" aria-label="Toggle color theme">
           <span id="theme-icon">🌙</span>
@@ -42,66 +39,80 @@
     </div>
   </header>
 
-  <main class="container main-wrap">
-    <!-- Editorial Hero -->
-    <section class="hero">
-      <div class="hero-kicker">
-        <span class="live-dot"></span>
-        <span>每日 08:30 新闻 · 09:30 arXiv 论文自动同步（HKT）</span>
+  <!-- Ambient Editorial Masthead -->
+  <section class="masthead">
+    <div class="container masthead-inner">
+      <div class="masthead-top">
+        <div class="hero-kicker">
+          <span class="live-dot"></span>
+          <span>每日 08:30 国内外资讯 · 09:30 arXiv 论文自动更新（HKT）</span>
+        </div>
+        <div class="stats-inline" id="stats-strip"></div>
       </div>
-      <h1 class="hero-title">Daily Spatial Video, AI &amp; World Models Radar</h1>
+
+      <h1 class="hero-title">Spatial Video &amp; AI Daily Radar</h1>
       <p class="hero-desc">
-        聚焦 <b>Spatial Video Generation</b>、<b>Generative 3D/4D Reconstruction</b>、<b>Agentic World Models</b> 与全球前沿 <b>AI / Agent</b> 动态；每日自动精选、沉淀并支持全历史实时检索。
+        两大独立频道：<b>每日学术论文</b>（Spatial Video · Generative 3D/4D Recon · Agentic Worlds）与 <b>每日全球及国内 AI / 科技财经资讯</b>（36氪 · 华尔街见闻 · 量子位 · IT之家 · OpenAI · NYT · BBC），支持全历史即时检索。
       </p>
 
-      <div class="stats-strip" id="stats-strip"></div>
-
-      <!-- Command Search & Date Switcher -->
-      <div class="controls-bar">
-        <div class="search-box">
-          <svg class="search-ico" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="7" />
-            <path d="m20 20-3.5-3.5" />
-          </svg>
-          <input id="global-search" type="search" placeholder="全历史检索论文、arXiv ID、方法名、AI 新闻关键词... (按 / 聚焦)" autocomplete="off" />
-          <button id="clear-search" class="clear-btn hidden" type="button" aria-label="Clear search">✕</button>
-          <kbd class="kbd-hint">/</kbd>
+      <!-- Channel Switcher + Controls Row -->
+      <div class="channel-bar">
+        <div class="channel-switch" role="tablist" aria-label="Primary channels">
+          <button class="ch-btn active" data-tab="papers" role="tab">
+            <span class="ch-ico">📄</span>
+            <span>每日论文</span>
+            <span class="ch-cnt" id="cnt-papers">0</span>
+          </button>
+          <button class="ch-btn" data-tab="news" role="tab">
+            <span class="ch-ico">📰</span>
+            <span>每日新闻</span>
+            <span class="ch-cnt" id="cnt-news">0</span>
+          </button>
+          <button class="ch-btn" data-tab="archive" role="tab">
+            <span class="ch-ico">🗂️</span>
+            <span>历史归档</span>
+            <span class="ch-cnt" id="cnt-archive">0</span>
+          </button>
         </div>
 
-        <div class="date-controls">
-          <label class="date-label" for="date-select">日期</label>
-          <select id="date-select" class="date-select" aria-label="选择历史日期"></select>
+        <div class="controls-right">
+          <div class="search-box">
+            <svg class="search-ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+            <input id="global-search" type="search" placeholder="全历史检索论文、arXiv ID、新闻... (/)" autocomplete="off" />
+            <button id="clear-search" class="clear-btn hidden" type="button" aria-label="Clear search">✕</button>
+          </div>
+          <div class="date-controls">
+            <select id="date-select" class="date-select" aria-label="选择历史日期"></select>
+          </div>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Segmented Navigation Tabs -->
-      <div class="tabs-bar" role="tablist">
-        <button class="tab-btn active" data-tab="overview" role="tab">✨ 今日总览</button>
-        <button class="tab-btn" data-tab="papers" role="tab">📄 每日论文 <span class="tab-cnt" id="cnt-papers">0</span></button>
-        <button class="tab-btn" data-tab="news" role="tab">📰 每日新闻 <span class="tab-cnt" id="cnt-news">0</span></button>
-        <button class="tab-btn" data-tab="archive" role="tab">🗂️ 历史归档 <span class="tab-cnt" id="cnt-archive">0</span></button>
-      </div>
-    </section>
-
-    <!-- Search Results Banner (shown only when searching) -->
+  <main class="container main-wrap">
+    <!-- Scoped Full-History Search View -->
     <section id="search-view" class="hidden"></section>
 
-    <!-- Main Dynamic Tab Panels -->
-    <section id="tab-overview" class="tab-panel"></section>
-    <section id="tab-papers" class="tab-panel hidden"></section>
+    <!-- Channel 1: Pure Academic Daily Papers -->
+    <section id="tab-papers" class="tab-panel"></section>
+
+    <!-- Channel 2: Pure Executive Daily News (Domestic + Global) -->
     <section id="tab-news" class="tab-panel hidden"></section>
+
+    <!-- Channel 3: Chronological History Archive -->
     <section id="tab-archive" class="tab-panel hidden"></section>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>
-        Curated by <a href="https://yihangtao.github.io/" target="_blank" rel="noopener">Yihang Tao</a> · City University of Hong Kong
-      </div>
+      <div>Curated by <a href="https://yihangtao.github.io/" target="_blank" rel="noopener">Yihang Tao</a> · City University of Hong Kong</div>
       <div class="footer-links">
         <a href="https://github.com/yihangtao/Awesome-Spatial-Video-Generation" target="_blank" rel="noopener">Awesome-Spatial-Video-Generation</a>
         <span>·</span>
-        <a href="https://github.com/yihangtao/blog" target="_blank" rel="noopener">Source Repo</a>
+        <a href="https://github.com/yihangtao/blog" target="_blank" rel="noopener">Blog Source</a>
       </div>
     </div>
   </footer>

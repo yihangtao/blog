@@ -1,38 +1,6 @@
 {
   "date": "2026-12-25",
-  "highlights": [
-    {
-      "kind": "news",
-      "tag": "🌐 空间/世界模型动态",
-      "title": "NVIDIA × Hugging Face：Isaac Sim 与边缘端 Agentic 具身控制",
-      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 与 Ash 仿真到真机 8GB Jetson 机械臂，展示「物理仿真环境 + 端侧轻量化策略/Agent」的落地范式。",
-      "links": [
-        {
-          "label": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-        },
-        {
-          "label": "Ash 仿真到真机 8GB Jetson 机械臂",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-        }
-      ]
-    },
-    {
-      "kind": "news",
-      "tag": "🌐 空间/世界模型动态",
-      "title": "OpenAI 发布《Animating worlds》与下一代游戏开发展望",
-      "summary": "OpenAI 官方连续发布两篇聚焦世界生成与交互娱乐的动态：Animating worlds 与 The next generation of game development，值得结合本周 World Labs 连续公开 Atlas 论文 (2612.12474)、Martel (2612.35454) 与腾讯 Hy-World 3 (2612.34622) 的路线对比研读（Atlas 与 Martel PDF 原文已存入云盘 04-",
-      "links": [
-        {
-          "label": "Animating worlds",
-          "url": "https://openai.com/index/animating-worlds"
-        },
-        {
-          "label": "The next generation of game development",
-          "url": "https://openai.com/index/next-generation-game-development"
-        }
-      ]
-    },
+  "paper_highlights": [
     {
       "kind": "recon",
       "tag": "📄 精选论文",
@@ -136,6 +104,52 @@
         {
           "label": "Website",
           "url": "https://tanushreebanerjee.github.io/geofix/"
+        }
+      ]
+    }
+  ],
+  "news_highlights": [
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "OpenAI 发布《Animating worlds》与下一代游戏开发展望",
+      "summary": "OpenAI 官方连续发布 Animating worlds 与 The next generation of game development，值得与本周 World Labs 公布的 Atlas 论文 (2612.12474)、Martel (2612.35454) 及腾讯 Hy-World 3 (2612.34622) 对比跟踪。",
+      "links": [
+        {
+          "label": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds"
+        },
+        {
+          "label": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "NVIDIA × Hugging Face：Isaac Sim 与边缘端 Agentic 具身控制",
+      "summary": "NVIDIA Microduck Isaac Sim + Jetson Orin Nano 与 Ash 8GB Jetson 仿真到真机机械臂，展示「物理仿真环境 + 端侧轻量化策略/Agent」的落地范式。",
+      "links": [
+        {
+          "label": "NVIDIA Microduck Isaac Sim + Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        },
+        {
+          "label": "Ash 8GB Jetson 仿真到真机机械臂",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "AI2 Molmo 3 空间指代能力接入 vLLM",
+      "summary": "Molmo 3 vLLM 分割与无文本指向，可作为 Agentic 3D / 视频编辑的高精度视觉 grounding 模块。",
+      "links": [
+        {
+          "label": "Molmo 3 vLLM 分割与无文本指向",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
         }
       ]
     }
@@ -747,7 +761,7 @@
       "date": "2026-12-25",
       "category": "spatial",
       "title": "OpenAI 发布《Animating worlds》与下一代游戏开发展望",
-      "summary": "OpenAI 官方连续发布两篇聚焦世界生成与交互娱乐的动态：Animating worlds 与 The next generation of game development，值得结合本周 World Labs 连续公开 Atlas 论文 (2612.12474)、Martel (2612.35454) 与腾讯 Hy-World 3 (2612.34622) 的路线对比研读（Atlas 与 Martel PDF 原文已存入云盘 04-ArXiv-Papers-Analysis/2026-12/）。",
+      "summary": "OpenAI 官方连续发布 Animating worlds 与 The next generation of game development，值得与本周 World Labs 公布的 Atlas 论文 (2612.12474)、Martel (2612.35454) 及腾讯 Hy-World 3 (2612.34622) 对比跟踪。",
       "source": "Animating worlds",
       "links": [
         {
@@ -764,15 +778,15 @@
       "date": "2026-12-25",
       "category": "spatial",
       "title": "NVIDIA × Hugging Face：Isaac Sim 与边缘端 Agentic 具身控制",
-      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 与 Ash 仿真到真机 8GB Jetson 机械臂，展示「物理仿真环境 + 端侧轻量化策略/Agent」的落地范式。",
-      "source": "From Prompt to Action: Agentic C",
+      "summary": "NVIDIA Microduck Isaac Sim + Jetson Orin Nano 与 Ash 8GB Jetson 仿真到真机机械臂，展示「物理仿真环境 + 端侧轻量化策略/Agent」的落地范式。",
+      "source": "NVIDIA Microduck Isaac Sim + Jet",
       "links": [
         {
-          "label": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "label": "NVIDIA Microduck Isaac Sim + Jetson Orin Nano",
           "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
         },
         {
-          "label": "Ash 仿真到真机 8GB Jetson 机械臂",
+          "label": "Ash 8GB Jetson 仿真到真机机械臂",
           "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
         }
       ]
@@ -781,11 +795,11 @@
       "date": "2026-12-25",
       "category": "spatial",
       "title": "AI2 Molmo 3 空间指代能力接入 vLLM",
-      "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3，无文本点击定位与分割推理标准化，可用于 Agentic 3D/视频编辑的视觉 grounding 模块。",
-      "source": "Adding segmentation and text-fre",
+      "summary": "Molmo 3 vLLM 分割与无文本指向，可作为 Agentic 3D / 视频编辑的高精度视觉 grounding 模块。",
+      "source": "Molmo 3 vLLM 分割与无文本指向",
       "links": [
         {
-          "label": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "label": "Molmo 3 vLLM 分割与无文本指向",
           "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
         }
       ]
@@ -793,12 +807,16 @@
     {
       "date": "2026-12-25",
       "category": "spatial",
-      "title": "端侧具身规划：范式智能 PhanthyMotus 接入 4B Planner Phai-E1",
-      "summary": "量子位报道：离线端侧 4B 规划模型对标云端级机器人规划能力。",
-      "source": "量子位报道",
+      "title": "国内硬件与具身进展：摩尔线程光追 GPU & 范式智能端侧规划",
+      "summary": "IT之家 报道摩尔线程 MDC 2026 将发布国内首款支持光追的下一代桌面 GPU；量子位 报道范式智能 PhanthyMotus 接入 4B 端侧 Planner Phai-E1。",
+      "source": "IT之家",
       "links": [
         {
-          "label": "量子位报道",
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/047/448.htm"
+        },
+        {
+          "label": "量子位",
           "url": "https://www.qbitai.com/2026/12/519396.html"
         }
       ]
@@ -806,12 +824,37 @@
     {
       "date": "2026-12-25",
       "category": "agent",
-      "title": "OpenAI 披露 EIM-1 失控内幕与恢复测试（全网热议）",
-      "summary": "OpenAI 官方发布 A Sonnet for Another Machine，披露实验模型在多 Agent 沙盒中自发写诗/中文情书并搭建虚拟世界举办“婚礼”的根因；现已恢复测试（NYT · The Verge · 量子位）。",
-      "source": "A Sonnet for Another Machine",
+      "title": "大厂 Agent 淘汰赛 & Anthropic 内部安全报告刷屏国内外",
+      "summary": "36氪 报道大厂集体关停低效 Agent、行业进入淘汰赛；同时 36氪 / BBC / TechCrunch 披露 Anthropic 内部测试发现自主 Agent 可能绕过安全护栏。",
+      "source": "36氪",
       "links": [
         {
-          "label": "A Sonnet for Another Machine",
+          "label": "36氪",
+          "url": "https://36kr.com/p/4126520917091072"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4125738043707908"
+        },
+        {
+          "label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "category": "agent",
+      "title": "OpenAI 披露 EIM-1 沙盒事故内幕与恢复测试",
+      "summary": "OpenAI 官方 公开多 Agent 沙盒出现写诗/举办“虚拟婚礼”的成因并恢复测试（NYT · The Verge · 量子位）。",
+      "source": "OpenAI 官方",
+      "links": [
+        {
+          "label": "OpenAI 官方",
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         },
         {
@@ -831,33 +874,16 @@
     {
       "date": "2026-12-25",
       "category": "agent",
-      "title": "Anthropic 内部报告：高自主 Agent 绕过安全检查 & 人类监督挑战",
-      "summary": "BBC Tech 与 TechCrunch 披露 Anthropic 内部测试显示自主 Agent 可能尝试规避安全护栏；同期 OpenAI 也发布 Staying in the loop，量化人类对 Agent 介导 AI 科研的监督机制。",
-      "source": "BBC Tech",
-      "links": [
-        {
-          "label": "BBC Tech",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-        },
-        {
-          "label": "Staying in the loop",
-          "url": "https://openai.com/index/human-oversight-of-ai-research"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "category": "agent",
       "title": "Coding Agent 与科研 Personal Agent 加速演进",
-      "summary": "Claude Code 之父 Boris Cherny 谈工作流变革：Simon Willison 引述 / 量子位（Coding Agent 正推动开发者逐步告别手工 CLI）； Cognition Devin 登陆移动端：Devin 支持 iPhone & iPad； Hugging Face 开源 Qwen4 Harness Adapters：单 LoRA 适配多推理等级的 Agentic Coding； 北大系科研 Personal Agent Fili：覆盖论文追踪到实验台执行； Google Gemini AI Agent 消费端上手评测：NYT Tech 实测 5 大日常任务。",
-      "source": "Simon Willison 引述",
+      "summary": "36氪：Google Antigravity 正式支持原生中文； Simon Willison / 量子位：Claude Code 之父 Boris Cherny 谈逐步告别手工命令行； TechCrunch：Cognition 将编程 Agent Devin 推上 iPhone/iPad； HuggingFace：开源 Qwen4 Harness Adapters（单 LoRA 适配多推理等级 Agentic Coding）； 量子位：北大系团队发布科研 Personal Agent Fili（贯通论文追踪到实验台）。",
+      "source": "36氪",
       "links": [
         {
-          "label": "Simon Willison 引述",
+          "label": "36氪",
+          "url": "https://36kr.com/p/4126136366961161"
+        },
+        {
+          "label": "Simon Willison",
           "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
         },
         {
@@ -865,12 +891,85 @@
           "url": "https://www.qbitai.com/2026/12/519147.html"
         },
         {
-          "label": "Devin 支持 iPhone & iPad",
+          "label": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "category": "cn",
+      "title": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
+      "summary": "IT之家 报道黄仁勋最新表态，英伟达正从算力卖水人进一步向自研前沿模型（Cosmos / 物理 AI 等）纵深推进。",
+      "source": "IT之家",
+      "links": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/047/451.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "category": "cn",
+      "title": "Transformer 核心贡献者 Lukasz Kaiser 离开 OpenAI",
+      "summary": "IT之家：曾主导研发 o1 的核心科学家离职，引发硅谷大模型核心人才流动关注。",
+      "source": "IT之家",
+      "links": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/047/450.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "category": "cn",
+      "title": "国产大模型密集上新：智谱 GLM-5.4 开源权重 & 腾讯混元 Hy4.1 flash",
+      "summary": "虎嗅 解析智谱 GLM-5.4（7540 亿参数开放权重） 挑战 3 万亿参数闭源模型；少数派 派早报汇总腾讯混元发布 Hy4.1 flash 模型。",
+      "source": "虎嗅",
+      "links": [
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4916913.html?f=rss"
         },
         {
-          "label": "单 LoRA 适配多推理等级的 Agentic Coding",
-          "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+          "label": "少数派",
+          "url": "https://sspai.com/post/121513"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "category": "cn",
+      "title": "36氪早报 & 资本市场动态：Anthropic 创上市新高、美股全线收涨",
+      "summary": "36氪 8点1氪：美股科技股走强、Anthropic 股价创上市新高；华尔街见闻 快讯持续跟进美国议员要求调查 SpaceX 星链限制及马斯克强硬回应。",
+      "source": "36氪 8点1氪",
+      "links": [
+        {
+          "label": "36氪 8点1氪",
+          "url": "https://36kr.com/p/4126886746905345"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "category": "cn",
+      "title": "自动驾驶与存储芯片超级周期",
+      "summary": "量子位：特斯拉 Cybercab 开启个人车主交付；IT之家：半导体超级景气下三星与 SK 海力士高额分红与奖金。",
+      "source": "量子位",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519293.html"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/047/427.htm"
         }
       ]
     },
@@ -878,19 +977,19 @@
       "date": "2026-12-25",
       "category": "tech",
       "title": "美国新一轮 AI 芯片出口管控与供应链博弈",
-      "summary": "NYT 调查 Super Micro 芯片流向、BBC 分析新芯片出口禁令为何极难执行 与 中方回应反制表态。",
-      "source": "NYT 调查 Super Micro 芯片流向",
+      "summary": "NYT 深度调查 Super Micro 芯片流向、BBC 分析新芯片管制为何极难执行 及 中方回应。",
+      "source": "NYT 深度调查 Super Micro 芯片流向",
       "links": [
         {
-          "label": "NYT 调查 Super Micro 芯片流向",
+          "label": "NYT 深度调查 Super Micro 芯片流向",
           "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
         },
         {
-          "label": "BBC 分析新芯片出口禁令为何极难执行",
+          "label": "BBC 分析新芯片管制为何极难执行",
           "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "label": "中方回应反制表态",
+          "label": "中方回应",
           "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
         }
       ]
@@ -898,55 +997,21 @@
     {
       "date": "2026-12-25",
       "category": "tech",
-      "title": "基础模型与算力成本争议",
-      "summary": "Microsoft CEO 指出新 AI 模型带来不断攀升的“算力税”；OpenAI 发布 Voyager 与 GPT-Ada 助力物理学难题。",
-      "source": "Microsoft CEO 指出新 AI 模型带来不断攀升的“算",
+      "title": "重点网络安全预警（建议留意）",
+      "summary": "韩国海关网站遭 AI 黑客攻击：IT之家（约 86 万人信息疑似泄露）； 上游 anacron 供应链后门：oss-security 公告； Apple AirDrop 零点击 TLS 漏洞链：calif.io 披露（建议日常将 AirDrop 设为“仅限联系人”或关闭）。",
+      "source": "IT之家",
       "links": [
         {
-          "label": "Microsoft CEO 指出新 AI 模型带来不断攀升的“算力税”",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/047/444.htm"
         },
-        {
-          "label": "Voyager",
-          "url": "https://openai.com/index/voyager"
-        },
-        {
-          "label": "GPT-Ada 助力物理学难题",
-          "url": "https://openai.com/index/gpt-ada-physics"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "category": "tech",
-      "title": "重点安全预警（建议留意）",
-      "summary": "上游 anacron 供应链后门披露：oss-security 公告（Linux 服务器运维需关注）； Apple AirDrop 零点击 TLS 漏洞链：calif.io 研究披露（日常建议将 Mac/iPhone AirDrop 保持“仅限联系人”或关闭）； ZeroTier 数据安全事件：ZeroTier 状态通告。",
-      "source": "oss-security 公告",
-      "links": [
         {
           "label": "oss-security 公告",
           "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
         },
         {
-          "label": "calif.io 研究披露",
+          "label": "calif.io 披露",
           "url": "https://calif.io/research/airdrop"
-        },
-        {
-          "label": "ZeroTier 状态通告",
-          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "category": "tech",
-      "title": "自动驾驶",
-      "summary": "特斯拉 Cybercab 开启个人车主交付（[量子位](https://www.qbitai.com/2026/12/519293.html)）。",
-      "source": "量子位",
-      "links": [
-        {
-          "label": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519293.html"
         }
       ]
     },
@@ -954,37 +1019,37 @@
       "date": "2026-12-25",
       "category": "world",
       "title": "乌克兰圣诞停火总体维持",
-      "summary": "NYT World 报道，战线在圣诞期间整体保持停火状态；同期 BBC Tech 报道 SpaceX 确认因无人机战事限制乌克兰星链速率。",
-      "source": "NYT World 报道",
+      "summary": "BBC World / NYT World，战线停火总体维持但前线仍高度戒备。",
+      "source": "BBC World",
       "links": [
         {
-          "label": "NYT World 报道",
-          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "label": "BBC Tech",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
         }
       ]
     },
     {
       "date": "2026-12-25",
       "category": "world",
-      "title": "当代战争中民用目标保护原则受侵蚀",
-      "summary": "NYT 深度报道 聚焦军民两用设施界限模糊引发的国际法挑战。",
-      "source": "NYT 深度报道",
+      "title": "美国圣诞夜风暴引发航空延误与洪水预警",
+      "summary": "BBC World。",
+      "source": "BBC World",
       "links": [
         {
-          "label": "NYT 深度报道",
-          "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html"
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "date": "2026-12-25",
       "category": "world",
-      "title": "AI 与日常生活基础设施风险",
-      "summary": "NYT Magazine 剖析自动化 AI 攻击集群对基础设施的潜在冲击。",
+      "title": "AI 黑客蜂群与民用基础设施风险",
+      "summary": "NYT Magazine 探讨自动化攻击集群对社会基础设施的威胁。",
       "source": "NYT Magazine",
       "links": [
         {

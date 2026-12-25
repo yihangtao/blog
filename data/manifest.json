@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25 14:42 HKT",
+  "updated_at": "2026-12-25 14:55 HKT",
   "latest_date": "2026-12-25",
   "total_papers": 50,
-  "total_news": 15,
+  "total_news": 18,
   "days": [
     {
       "date": "2026-12-25",
       "papers_count": 50,
-      "news_count": 15,
-      "headline": "NVIDIA × Hugging Face：Isaac Sim 与边缘端 Agentic 具身控制"
+      "news_count": 18,
+      "headline": "MemAnchor: Memory-Anchored Denoising for Video World Models"
     }
   ]
 }
