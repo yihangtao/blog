@@ -600,13 +600,21 @@ mark {
   .split-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
+  html, body { overflow-x: hidden; max-width: 100vw; }
   .container { padding: 0 14px; }
-  .topbar-inner { height: 56px; }
+  .topbar-inner { height: 54px; gap: 6px; }
   .brand-sep, .brand-sub { display: none; }
-  .nav-pill { padding: 5px 10px; font-size: 12px; }
+  .brand-text strong { font-size: 15.5px; }
+  .top-actions { gap: 5px; flex-shrink: 0; }
+  .nav-pill { padding: 4px 8px; font-size: 11.5px; }
+  .nav-pill.accent .arrow { display: none; }
+  .icon-btn { width: 30px; height: 30px; font-size: 13px; }
   .controls-bar { flex-direction: column; align-items: stretch; }
   .date-controls { justify-content: space-between; }
+  .date-select { max-width: 220px; }
   .kbd-hint { display: none; }
   .highlights-grid, .archive-grid { grid-template-columns: 1fr; }
-  .main-wrap { padding-top: 22px; }
+  .hl-card, .item-card, .archive-card { min-width: 0; overflow-wrap: anywhere; }
+  .link-chip { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .main-wrap { padding-top: 20px; }
 }
