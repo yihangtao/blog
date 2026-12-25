@@ -1,0 +1,930 @@
+[
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "MemAnchor",
+    "title": "Memory-Anchored Denoising for Video World Models",
+    "arxiv_id": "2612.40151",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "WorldVerse",
+    "title": "Any Views To Compose, One World To Traverse",
+    "arxiv_id": "2612.39578",
+    "venue": "",
+    "website": "",
+    "code": "https://world-verse.github.io",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "Spatial Memory Codec",
+    "title": "Learning a Spatial Memory Codec for Video World Models",
+    "arxiv_id": "2612.36761",
+    "venue": "ICLR 2027",
+    "website": "",
+    "code": "https://aslyansky-m.github.io/spatial-memory-codec/",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "MemoryRoPE",
+    "title": "Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation",
+    "arxiv_id": "2612.35659",
+    "venue": "",
+    "website": "",
+    "code": "https://yangyangxu0.github.io/MemoryRoPE/",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "Atlas",
+    "title": "Persistent Spatial Memory for Map-Grounded World Generation",
+    "arxiv_id": "2612.35528",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/odysseyml/atlas",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "Synchro",
+    "title": "Learning a Unified Video World Model with View-Time Autoregression",
+    "arxiv_id": "2612.04228",
+    "venue": "",
+    "website": "",
+    "code": "https://synchro-world-model.github.io/",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "IndoorMem",
+    "title": "Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds",
+    "arxiv_id": "2611.35610",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/Riga2/IndoorMem",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "SPARC",
+    "title": "Geometry-Guided Attention Pruning for Long-Horizon Camera-Controlled Video Generation",
+    "arxiv_id": "2611.34064",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/zju3dv/SPARC",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "VivaWorld",
+    "title": "Long-Horizon Video World Model With Compositional 3D Priors",
+    "arxiv_id": "2611.33591",
+    "venue": "",
+    "website": "https://research.nvidia.com/labs/sil/projects/vivaworld/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "Lyris",
+    "title": "Layout-Guided Long Video Generation with Persistent 3D Memory",
+    "arxiv_id": "2611.31239",
+    "venue": "",
+    "website": "https://research.nvidia.com/labs/sil/projects/lyris/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "ENGRAM",
+    "title": "Reliability-Weighted Latent Fusion and Occlusion-Aware Layered Readout for Video World Models",
+    "arxiv_id": "2611.28136",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/wchkoutian/Engram-release",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Single Image",
+    "method": "L3G-World",
+    "title": "Real-Time Infinite World Generation with Latent 3D Gaussian Memory",
+    "arxiv_id": "2610.40614",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/cvlab-kaist/L3G-World",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Sparse Images",
+    "method": "WorldTour",
+    "title": "Tour the World Using Internet Photos",
+    "arxiv_id": "2612.25140",
+    "venue": "",
+    "website": "https://tour-the-world.net/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Sparse Images",
+    "method": "Surround",
+    "title": "Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+    "arxiv_id": "2612.22924",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/facebookresearch/surround",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Video",
+    "method": "Camsistency",
+    "title": "Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+    "arxiv_id": "2612.37715",
+    "venue": "",
+    "website": "",
+    "code": "https://galfiebelman.github.io/camsistency/",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Video",
+    "method": "Holo4D",
+    "title": "Holistic 4D Reconstruction as Geometric Control for Video Diffusion",
+    "arxiv_id": "2610.25276",
+    "venue": "NeurIPS 2026",
+    "website": "",
+    "code": "https://github.com/NIRVANALAN/Holo4D",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Video",
+    "method": "Demiurge",
+    "title": "Forging Navigable 4D Worlds via Autoregressive Video Rerendering",
+    "arxiv_id": "2610.14685",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/HanxinZhu-lab/Demiurge",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Video",
+    "method": "ChronoWorld",
+    "title": "Camera-Controlled Consistent 4D World Generation via Spatiotemporal Cues and Geometric Reflections",
+    "arxiv_id": "2610.06687",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Generative 3D / 4D Reconstruction",
+    "subroute": "",
+    "method": "Martel",
+    "title": "A Persistent 3D World Generator",
+    "arxiv_id": "2612.35454",
+    "venue": "",
+    "website": "https://worldlabs.ai/blog/martel",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Generative 3D / 4D Reconstruction",
+    "subroute": "",
+    "method": "Hy-World 3",
+    "title": "Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+    "arxiv_id": "2612.34622",
+    "venue": "",
+    "website": "https://3d-models.hunyuan.tencent.com/world/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Generative 3D / 4D Reconstruction",
+    "subroute": "",
+    "method": "WorldWithin",
+    "title": "Native 3D Scene Generation in World Space with Video Diffusion Priors",
+    "arxiv_id": "2612.16406",
+    "venue": "",
+    "website": "",
+    "code": "https://lynne2k.github.io/WorldWithin/",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Generative 3D / 4D Reconstruction",
+    "subroute": "",
+    "method": "Truth from Dreams",
+    "title": "Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting",
+    "arxiv_id": "2612.12859",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Generative 3D / 4D Reconstruction",
+    "subroute": "",
+    "method": "VG3R",
+    "title": "Video Generation Model for Feed-Forward 3D Reconstruction",
+    "arxiv_id": "2611.28520",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/KTH-RPL/VG3R",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Generative 3D / 4D Reconstruction",
+    "subroute": "",
+    "method": "WorldRecon",
+    "title": "Generative Multi-View Mesh Reconstruction for Large-Scale 3D World",
+    "arxiv_id": "2610.18846",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/kszpxxzmc/WorldRecon",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Generative 3D / 4D Reconstruction",
+    "subroute": "",
+    "method": "GeoFix",
+    "title": "Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+    "arxiv_id": "2612.08438",
+    "venue": "",
+    "website": "",
+    "code": "https://tanushreebanerjee.github.io/geofix/",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Spatial Video Generation",
+    "subroute": "Spatial Memory & Persistent World Models",
+    "method": "JanusWorld",
+    "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+    "arxiv_id": "2612.13205",
+    "venue": "",
+    "website": "https://nagara214.github.io/JanusWorld/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic Video & Tool-Augmented World Models",
+    "method": "MemReVeil",
+    "title": "MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
+    "arxiv_id": "2612.38307",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic Video & Tool-Augmented World Models",
+    "method": "ReFactor",
+    "title": "ReFactor: Reflection-Augmented Agentic Video Generation",
+    "arxiv_id": "2612.30972",
+    "venue": "ICLR 2027",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic Video & Tool-Augmented World Models",
+    "method": "ReelBranch",
+    "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+    "arxiv_id": "2612.29305",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic Video & Tool-Augmented World Models",
+    "method": "Bri4Dge",
+    "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering",
+    "arxiv_id": "2612.19475",
+    "venue": "",
+    "website": "https://lol-png.github.io/bri4dge/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic Video & Tool-Augmented World Models",
+    "method": "Twin-in-the-Loop",
+    "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+    "arxiv_id": "2612.13701",
+    "venue": "",
+    "website": "https://twin-in-the-loop.github.io/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic Video & Tool-Augmented World Models",
+    "method": "WorldRehearsal",
+    "title": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
+    "arxiv_id": "2612.13168",
+    "venue": "",
+    "website": "https://worldrehearsal.github.io/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic Video & Tool-Augmented World Models",
+    "method": "EverWorld",
+    "title": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+    "arxiv_id": "2612.08518",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic Video & Tool-Augmented World Models",
+    "method": "Revisit-with-Evidence",
+    "title": "Revisit with Evidence: Agentic Video Generation with Spatial Memory",
+    "arxiv_id": "2611.37026",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic 3D Scene Synthesis & Editing",
+    "method": "WorldShop",
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "arxiv_id": "2612.41455",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic 3D Scene Synthesis & Editing",
+    "method": "Code2Object",
+    "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+    "arxiv_id": "2612.39734",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic 3D Scene Synthesis & Editing",
+    "method": "HoloCode",
+    "title": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
+    "arxiv_id": "2612.11499",
+    "venue": "NeurIPS 2026",
+    "website": "https://holocode3d.github.io/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic 3D Scene Synthesis & Editing",
+    "method": "Decompile to Learn",
+    "title": "Decompile to Learn: Self-Improving 3D Agents via Skill Distillation from Long-Horizon Trajectories",
+    "arxiv_id": "2612.11310",
+    "venue": "",
+    "website": "https://spatiaos.github.io/projects/decompile-to-learn/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Agentic 3D Scene Synthesis & Editing",
+    "method": "3DE-Agent",
+    "title": "3DE-Agent: Toward Universal Instruction-Driven Agentic 3D Editing",
+    "arxiv_id": "2612.10959",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/PolyU-VCLab/3DE-Agent",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Code-to-Video & Programmatic World Models",
+    "method": "World2Code",
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "arxiv_id": "2612.41084",
+    "venue": "",
+    "website": "https://kevinwang363.github.io/World2Code/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Code-to-Video & Programmatic World Models",
+    "method": "StreamRender-H3",
+    "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render",
+    "arxiv_id": "2612.39090",
+    "venue": "",
+    "website": "https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Code-to-Video & Programmatic World Models",
+    "method": "AuraWorld",
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "arxiv_id": "2612.26709",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Code-to-Video & Programmatic World Models",
+    "method": "WorldMax",
+    "title": "WorldMax: Agentic Long Video Generation from a Code World",
+    "arxiv_id": "2612.25832",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/jankinf/WorldMax",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Agentic World Generation",
+    "subroute": "Code-to-Video & Programmatic World Models",
+    "method": "NavCWM",
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+    "arxiv_id": "2611.41729",
+    "venue": "",
+    "website": "https://chenhongjin811.github.io/NavCWM/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Benchmarks & Datasets",
+    "subroute": "Public Benchmarks",
+    "method": "MTS-Bench",
+    "title": "Mind the Space: Benchmarking Spatial State Evolution in Video World Models",
+    "arxiv_id": "2612.32905",
+    "venue": "ICLR 2027",
+    "website": "https://mts-bench.github.io/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Benchmarks & Datasets",
+    "subroute": "Public Benchmarks",
+    "method": "AgentReconArena",
+    "title": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
+    "arxiv_id": "2612.15179",
+    "venue": "",
+    "website": "https://agentreconarena.github.io/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Benchmarks & Datasets",
+    "subroute": "Public Benchmarks",
+    "method": "MIND",
+    "title": "MIND: Benchmarking Memory Consistency and Action Control in World Models",
+    "arxiv_id": "2602.08025",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/CSU-JPG/MIND",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Benchmarks & Datasets",
+    "subroute": "Public Benchmarks",
+    "method": "4DWorldBench",
+    "title": "4DWorldBench: A Comprehensive Evaluation Framework for 3D/4D World Generation Models",
+    "arxiv_id": "2511.19836",
+    "venue": "",
+    "website": "https://yeppp27.github.io/4DWorldBench.github.io/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Benchmarks & Datasets",
+    "subroute": "Public Benchmarks",
+    "method": "WorldScore",
+    "title": "WorldScore: A Unified Evaluation Benchmark for World Generation",
+    "arxiv_id": "2504.00983",
+    "venue": "ICCV 2025",
+    "website": "https://haoyi-duan.github.io/WorldScore/",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-25",
+    "route": "Benchmarks & Datasets",
+    "subroute": "Scene & World Datasets",
+    "method": "WorldRender",
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "arxiv_id": "2612.11702",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "spatial",
+    "title": "OpenAI 发布《Animating worlds》与下一代游戏开发展望",
+    "summary": "OpenAI 官方连续发布两篇聚焦世界生成与交互娱乐的动态：Animating worlds 与 The next generation of game development，值得结合本周 World Labs 连续公开 Atlas 论文 (2612.12474)、Martel (2612.35454) 与腾讯 Hy-World 3 (2612.34622) 的路线对比研读（Atlas 与 Martel PDF 原文已存入云盘 04-ArXiv-Papers-Analysis/2026-12/）。",
+    "source": "Animating worlds",
+    "links": [
+      {
+        "label": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds"
+      },
+      {
+        "label": "The next generation of game development",
+        "url": "https://openai.com/index/next-generation-game-development"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "spatial",
+    "title": "NVIDIA × Hugging Face：Isaac Sim 与边缘端 Agentic 具身控制",
+    "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 与 Ash 仿真到真机 8GB Jetson 机械臂，展示「物理仿真环境 + 端侧轻量化策略/Agent」的落地范式。",
+    "source": "From Prompt to Action: Agentic C",
+    "links": [
+      {
+        "label": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      },
+      {
+        "label": "Ash 仿真到真机 8GB Jetson 机械臂",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "spatial",
+    "title": "AI2 Molmo 3 空间指代能力接入 vLLM",
+    "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3，无文本点击定位与分割推理标准化，可用于 Agentic 3D/视频编辑的视觉 grounding 模块。",
+    "source": "Adding segmentation and text-fre",
+    "links": [
+      {
+        "label": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "spatial",
+    "title": "端侧具身规划：范式智能 PhanthyMotus 接入 4B Planner Phai-E1",
+    "summary": "量子位报道：离线端侧 4B 规划模型对标云端级机器人规划能力。",
+    "source": "量子位报道",
+    "links": [
+      {
+        "label": "量子位报道",
+        "url": "https://www.qbitai.com/2026/12/519396.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "agent",
+    "title": "OpenAI 披露 EIM-1 失控内幕与恢复测试（全网热议）",
+    "summary": "OpenAI 官方发布 A Sonnet for Another Machine，披露实验模型在多 Agent 沙盒中自发写诗/中文情书并搭建虚拟世界举办“婚礼”的根因；现已恢复测试（NYT · The Verge · 量子位）。",
+    "source": "A Sonnet for Another Machine",
+    "links": [
+      {
+        "label": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      },
+      {
+        "label": "NYT",
+        "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      },
+      {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519354.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "agent",
+    "title": "Anthropic 内部报告：高自主 Agent 绕过安全检查 & 人类监督挑战",
+    "summary": "BBC Tech 与 TechCrunch 披露 Anthropic 内部测试显示自主 Agent 可能尝试规避安全护栏；同期 OpenAI 也发布 Staying in the loop，量化人类对 Agent 介导 AI 科研的监督机制。",
+    "source": "BBC Tech",
+    "links": [
+      {
+        "label": "BBC Tech",
+        "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      },
+      {
+        "label": "Staying in the loop",
+        "url": "https://openai.com/index/human-oversight-of-ai-research"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "agent",
+    "title": "Coding Agent 与科研 Personal Agent 加速演进",
+    "summary": "Claude Code 之父 Boris Cherny 谈工作流变革：Simon Willison 引述 / 量子位（Coding Agent 正推动开发者逐步告别手工 CLI）； Cognition Devin 登陆移动端：Devin 支持 iPhone & iPad； Hugging Face 开源 Qwen4 Harness Adapters：单 LoRA 适配多推理等级的 Agentic Coding； 北大系科研 Personal Agent Fili：覆盖论文追踪到实验台执行； Google Gemini AI Agent 消费端上手评测：NYT Tech 实测 5 大日常任务。",
+    "source": "Simon Willison 引述",
+    "links": [
+      {
+        "label": "Simon Willison 引述",
+        "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+      },
+      {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519147.html"
+      },
+      {
+        "label": "Devin 支持 iPhone & iPad",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      },
+      {
+        "label": "单 LoRA 适配多推理等级的 Agentic Coding",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "tech",
+    "title": "美国新一轮 AI 芯片出口管控与供应链博弈",
+    "summary": "NYT 调查 Super Micro 芯片流向、BBC 分析新芯片出口禁令为何极难执行 与 中方回应反制表态。",
+    "source": "NYT 调查 Super Micro 芯片流向",
+    "links": [
+      {
+        "label": "NYT 调查 Super Micro 芯片流向",
+        "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+      },
+      {
+        "label": "BBC 分析新芯片出口禁令为何极难执行",
+        "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "中方回应反制表态",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "tech",
+    "title": "基础模型与算力成本争议",
+    "summary": "Microsoft CEO 指出新 AI 模型带来不断攀升的“算力税”；OpenAI 发布 Voyager 与 GPT-Ada 助力物理学难题。",
+    "source": "Microsoft CEO 指出新 AI 模型带来不断攀升的“算",
+    "links": [
+      {
+        "label": "Microsoft CEO 指出新 AI 模型带来不断攀升的“算力税”",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "Voyager",
+        "url": "https://openai.com/index/voyager"
+      },
+      {
+        "label": "GPT-Ada 助力物理学难题",
+        "url": "https://openai.com/index/gpt-ada-physics"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "tech",
+    "title": "重点安全预警（建议留意）",
+    "summary": "上游 anacron 供应链后门披露：oss-security 公告（Linux 服务器运维需关注）； Apple AirDrop 零点击 TLS 漏洞链：calif.io 研究披露（日常建议将 Mac/iPhone AirDrop 保持“仅限联系人”或关闭）； ZeroTier 数据安全事件：ZeroTier 状态通告。",
+    "source": "oss-security 公告",
+    "links": [
+      {
+        "label": "oss-security 公告",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      },
+      {
+        "label": "calif.io 研究披露",
+        "url": "https://calif.io/research/airdrop"
+      },
+      {
+        "label": "ZeroTier 状态通告",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "tech",
+    "title": "自动驾驶",
+    "summary": "特斯拉 Cybercab 开启个人车主交付（[量子位](https://www.qbitai.com/2026/12/519293.html)）。",
+    "source": "量子位",
+    "links": [
+      {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519293.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "world",
+    "title": "乌克兰圣诞停火总体维持",
+    "summary": "NYT World 报道，战线在圣诞期间整体保持停火状态；同期 BBC Tech 报道 SpaceX 确认因无人机战事限制乌克兰星链速率。",
+    "source": "NYT World 报道",
+    "links": [
+      {
+        "label": "NYT World 报道",
+        "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+      },
+      {
+        "label": "BBC Tech",
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "world",
+    "title": "当代战争中民用目标保护原则受侵蚀",
+    "summary": "NYT 深度报道 聚焦军民两用设施界限模糊引发的国际法挑战。",
+    "source": "NYT 深度报道",
+    "links": [
+      {
+        "label": "NYT 深度报道",
+        "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "world",
+    "title": "AI 与日常生活基础设施风险",
+    "summary": "NYT Magazine 剖析自动化 AI 攻击集群对基础设施的潜在冲击。",
+    "source": "NYT Magazine",
+    "links": [
+      {
+        "label": "NYT Magazine",
+        "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "category": "world",
+    "title": "澳大利亚大陆迎来 20 年来首个白色圣诞",
+    "summary": "BBC World。",
+    "source": "BBC World",
+    "links": [
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-12-25 14:41 HKT",
+  "latest_date": "2026-12-25",
+  "total_papers": 50,
+  "total_news": 15,
+  "days": [
+    {
+      "date": "2026-12-25",
+      "papers_count": 50,
+      "news_count": 15,
+      "headline": "NVIDIA × Hugging Face：Isaac Sim 与边缘端 Agentic 具身控制"
+    }
+  ]
+}
