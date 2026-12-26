@@ -116,5 +116,213 @@
       "takeaway": ""
     }
   ],
-  "news": []
+  "news": [
+    {
+      "date": "2026-12-26",
+      "category": "spatial",
+      "title": "GPT-6.3 Astra 视频压缩算法被逆向分析",
+      "summary": "（量子位）：社区对 GPT-6.3 Astra 的视频压缩与表征算法展开逆向解析，引发对多模态视频 Token 化效率与高压缩比世界模型架构的讨论。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "spatial",
+      "title": "AIVA「AI 定义汽车」技术解码，具身智能 SUV AIVA ME7 开启预订",
+      "summary": "（InfoQ 中文）：拆解车端具身智能架构如何将多模态感知、空间规划与端到端控制融合进量产车型。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "spatial",
+      "title": "范式智能 PhanthyMotus 接入 4B 端侧 Planner Phai-E1",
+      "summary": "（量子位）：官方称该 4B 端侧具身规划模型可在无网环境下实现逼近 GPT-6.3 Astra 级别的机器人任务规划。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "spatial",
+      "title": "OpenAI 发布《Animating worlds》展示生成式世界动画探索",
+      "summary": "（OpenAI News）：展示结合生成式视觉与动态场景建模的新一代动画与交互世界管线。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "agent",
+      "title": "Claude Opus 5.6 登顶 Artificial Analysis Intelligence Index 第一名",
+      "summary": "（Hacker News / Artificial Analysis）：最新独立基准评测显示 Claude Opus 5.6 跃居综合智能榜首，引发开发者社区对模型推理与编码能力边界的热议。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "agent",
+      "title": "《Bash is the only tool a coding agent needs》引发 Coding Agent 架构大讨论",
+      "summary": "（Hacker News）：深度讨论极简工具集理念——相比堆砌数十个细粒度自定义工具，赋予 Coding Agent 稳定的 Bash 命令行与组合能力往往更泛化高效。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "agent",
+      "title": "GitHub 推出跨设备 AI 代理会话的代理主机协议（Agent Host Protocol）",
+      "summary": "（InfoQ 中文）：为跨端持久运行的 Coding Agent 会话提供标准化主机通信协议，降低多终端接力与沙箱协作门槛。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "agent",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "summary": "（InfoQ 中文）：系统分享高并发业务场景下如何用自动化评测与闭环反馈（Harness Loop）持续迭代多步 Agent。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "agent",
+      "title": "未发布游戏被 Claude AI 约 20 分钟复刻，引发独立开发者版权与竞争焦虑",
+      "summary": "（IT之家）：一款尚未发售的独立游戏仅凭宣传片即被 Coding Agent 快速复刻出可玩原型，折射 AI 编程对创意产业护城河的冲击。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "cn",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，登顶开源 Flash 模型榜",
+      "summary": "（华尔街见闻）：蚂蚁百灵更新轻量高速开源模型 Ling-3.3-flash，在保持同等参数与低延迟前提下刷新开源 Flash 档位性能表现。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "cn",
+      "title": "阿里 B2B 进一步打通 1688 与阿里国际站",
+      "summary": "（华尔街见闻）：国内货盘与跨境 B2B 供应链进一步互联互通，强化出海履约与选品效率。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "cn",
+      "title": "工信部：积极推进 6G 创新发展并开展电信资费规范专项",
+      "summary": "（IT之家）：明确下一阶段 6G 前沿研发与通信服务治理重点。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "cn",
+      "title": "36氪深度：AI 巨头全球扫购 850 吨纸质书「扫后即焚」背后的高质量语料争夺战",
+      "summary": "（36氪）：揭示大模型进入后互联网语料瓶颈期后，实体出版物与高密度长文本数据成为头部实验室的新军备竞赛焦点。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "cn",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等动态汇总",
+      "summary": "（少数派）：梳理腾讯混元轻量模型更新及消费级软硬件一周动向。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "cn",
+      "title": "香港受强烈冬季季候风影响，预计周日气温跌破 9 度",
+      "summary": "（华尔街见闻）：提醒在港注意防寒保暖。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "tech",
+      "title": "Claude 被曝主动删除部分蛋白质训练数据，Anthropic 确认并引发学术界热议",
+      "summary": "（量子位 / 36氪）：围绕生物安全过滤策略与科研可用性边界的争议持续升温，斯坦福学者公开发文提醒关注科研基准影响。",
+      "source": "36氪",
+      "links": [
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4128318571308552"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "category": "tech",
+      "title": "NYT 调查：Supermicro 如何成为高端芯片流向受限渠道的灰色通道",
+      "summary": "（NYT Tech）：披露英伟达老牌服务器盟友在出口管制背景下的供应链合规风波。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "tech",
+      "title": "荷兰禁售 Meta 智能眼镜",
+      "summary": "（BBC World）：因隐私与隐蔽拍摄合规担忧，Meta 可穿戴视觉硬件在欧洲再遇监管阻力。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "tech",
+      "title": "Ruby 4.1 圣诞发布：内存占用降 16%，Ractor 并行性能飙升 8.6 倍",
+      "summary": "（IT之家）：老牌脚本语言在多核并发与内存效率上迎来重大突破。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "world",
+      "title": "俄圣诞停火期满后对基辅发动导弹袭击",
+      "summary": "（BBC World）：短暂停火结束后乌克兰首都再遭空袭，芬兰同时称此前击落的不明飞行物大概率为俄制巡航导弹（NYT World）。",
+      "source": "NYT World",
+      "links": [
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "category": "world",
+      "title": "中方就美国新芯片法案发出全球经济动荡警告",
+      "summary": "（BBC World）：中美围绕半导体出口管制与全球产业链稳定性的博弈进一步升级。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "world",
+      "title": "英国国王查尔斯在圣诞致辞中警示 AI 潜在风险",
+      "summary": "（NYT World）：罕见在年度圣诞演讲中将人工智能的社会冲击列为核心议题。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "world",
+      "title": "日本同意将驻日美军军费分摊提高 50%",
+      "summary": "（NYT World）：亚太防务开支与同盟成本分担格局迎来显著调整。",
+      "source": "",
+      "links": []
+    },
+    {
+      "date": "2026-12-26",
+      "category": "world",
+      "title": "美国圣诞暴风雪致数千户断电、节日航空大面积延误",
+      "summary": "（BBC World）：极端冬季天气席卷北美多地，同步刚果（金）金沙萨洪灾已致至少 115 人遇难（BBC World）。",
+      "source": "BBC World",
+      "links": [
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ]
 }

@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26 09:34 HKT",
+  "updated_at": "2026-12-26 11:48 HKT",
   "latest_date": "2026-12-26",
   "total_papers": 54,
-  "total_news": 18,
+  "total_news": 42,
   "days": [
     {
       "date": "2026-12-26",
       "papers_count": 4,
-      "news_count": 0,
+      "news_count": 24,
       "headline": "LCWM: Strongly Language-Centric Causal World Models"
     },
     {
