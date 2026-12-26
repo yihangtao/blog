@@ -1,6 +1,58 @@
 [
   {
     "kind": "paper",
+    "date": "2026-12-26",
+    "route": "Spatial Video Generation",
+    "subroute": "Spatial Memory & Persistent World Models",
+    "method": "LCWM",
+    "title": "Strongly Language-Centric Causal World Models",
+    "arxiv_id": "2612.41447",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/primecai/LCWM",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-26",
+    "route": "Spatial Video Generation",
+    "subroute": "Spatial Memory & Persistent World Models",
+    "method": "SolarWM-Lite",
+    "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+    "arxiv_id": "2612.39765",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/Junchao-cs/SolarWM",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-26",
+    "route": "Spatial Video Generation",
+    "subroute": "Geometry & Camera-Controlled Video Generation",
+    "method": "Control Delayed, Not Denied",
+    "title": "Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction",
+    "arxiv_id": "2612.38546",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-26",
+    "route": "Foundation Models（1 篇）",
+    "subroute": "Geometry / 3D Backbones",
+    "method": "Memor",
+    "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+    "arxiv_id": "2612.38632",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/facebookresearch/memor",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
     "date": "2026-12-25",
     "route": "Spatial Video Generation",
     "subroute": "Single Image",

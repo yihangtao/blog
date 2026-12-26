@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-26",
+  "paper_highlights": [
+    {
+      "kind": "recon",
+      "tag": "📄 精选论文",
+      "title": "Memor (Meta FAIR)",
+      "arxiv_id": "2612.38632",
+      "summary": "核心突破：提出统一的 6B 规模空间智能记忆主干，仅通过相机位姿与几何预训练即可构建同时兼容离线全视角与在线流式输入的隐式场景记忆（Latent Scene Memory）。 亮点：在无需 Bundle Adjustment 的情况下，离线与在线前馈重建精度在多达 2,048 个视角上追平甚至超越传统 SfM；冻结主干后仅需极少 GPU-hour 训练轻量任务解码器（支持 3D 点、相机射线、语言乃至生成用噪声 Token 查询），即可在 4D 跟踪、3D 语言定位、导航与动静态新视角合成上全面打平或超越专用模型。",
+      "links": [
+        {
+          "label": "arXiv:2612.38632",
+          "url": "https://arxiv.org/abs/2612.38632"
+        },
+        {
+          "label": "Website",
+          "url": "https://facebookresearch.github.io/memor/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/facebookresearch/memor"
+        }
+      ]
+    },
+    {
+      "kind": "video",
+      "tag": "📄 精选论文",
+      "title": "LCWM (Stanford / MBZUAI / CUHK)",
+      "arxiv_id": "2612.41447",
+      "summary": "核心突破：重新审视语言在因果世界模型中的核心地位，以高更新频率（每 4 帧约 0.2 秒写入一次、平均约 190 Token 的稠密场景状态）和共享注意力联合训练替代传统“一次性粗粒度 Prompt”，让语言主干主导因果推理与状态演化，流匹配视频生成器仅负责补全文本未覆盖的视觉细节。 亮点：在 50 秒长程滚动生成（Rollout Stability）与相机大角度转离后回访（120 度转向记忆测试，如保留挖洞或放置方块后的场景编辑状态）上大幅减少画面漂移与记忆遗忘。",
+      "links": [
+        {
+          "label": "arXiv:2612.41447",
+          "url": "https://arxiv.org/abs/2612.41447"
+        },
+        {
+          "label": "Website",
+          "url": "https://primecai.github.io/lcwm/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/primecai/LCWM"
+        }
+      ]
+    },
+    {
+      "kind": "video",
+      "tag": "📄 精选论文",
+      "title": "SolarWM-Lite",
+      "arxiv_id": "2612.39765",
+      "summary": "核心突破：针对交互式世界模型“每加一项能力就得重跑全套双向训练 + 教师强迫 + DMD 蒸馏”的高昂成本，提出高信息密度数据筛选（仅用 67k 片段，不足原 1.43M 语料的 5%）与模块化 LoRA 即插即用方案。 亮点：在教师强迫因果模型上单独训练好的文本触发事件 LoRA 或空间记忆 LoRA 可直接挂载至 4 步蒸馏学生模型，无需重新蒸馏即可在 768p 分辨率下以 24.4 FPS 实时运行，并在 Orbia 长程滚动记忆榜单与 WBench 榜单分别取得第一。",
+      "links": [
+        {
+          "label": "arXiv:2612.39765",
+          "url": "https://arxiv.org/abs/2612.39765"
+        },
+        {
+          "label": "Website",
+          "url": "https://junchao-cs.github.io/SolarWM-Web/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Junchao-cs/SolarWM"
+        }
+      ]
+    }
+  ],
+  "news_highlights": [],
+  "papers": [
+    {
+      "date": "2026-12-26",
+      "route": "Spatial Video Generation",
+      "subroute": "Spatial Memory & Persistent World Models",
+      "method": "LCWM",
+      "title": "Strongly Language-Centric Causal World Models",
+      "arxiv_id": "2612.41447",
+      "venue": "",
+      "website": "",
+      "code": "https://github.com/primecai/LCWM",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-26",
+      "route": "Spatial Video Generation",
+      "subroute": "Spatial Memory & Persistent World Models",
+      "method": "SolarWM-Lite",
+      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+      "arxiv_id": "2612.39765",
+      "venue": "",
+      "website": "",
+      "code": "https://github.com/Junchao-cs/SolarWM",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-26",
+      "route": "Spatial Video Generation",
+      "subroute": "Geometry & Camera-Controlled Video Generation",
+      "method": "Control Delayed, Not Denied",
+      "title": "Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction",
+      "arxiv_id": "2612.38546",
+      "venue": "",
+      "website": "",
+      "code": "",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-26",
+      "route": "Foundation Models（1 篇）",
+      "subroute": "Geometry / 3D Backbones",
+      "method": "Memor",
+      "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+      "arxiv_id": "2612.38632",
+      "venue": "",
+      "website": "",
+      "code": "https://github.com/facebookresearch/memor",
+      "takeaway": ""
+    }
+  ],
+  "news": []
+}
