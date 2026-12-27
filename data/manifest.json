@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-12-26 11:48 HKT",
-  "latest_date": "2026-12-26",
+  "updated_at": "2026-12-27 08:32 HKT",
+  "latest_date": "2026-12-27",
   "total_papers": 54,
-  "total_news": 42,
+  "total_news": 62,
   "days": [
+    {
+      "date": "2026-12-27",
+      "papers_count": 0,
+      "news_count": 20,
+      "headline": "华擎发布 RBK-100 物理 AI 开发套件，主从双机械臂降低具身训练门槛"
+    },
     {
       "date": "2026-12-26",
       "papers_count": 4,
