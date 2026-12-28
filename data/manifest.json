@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-12-27 09:32 HKT",
-  "latest_date": "2026-12-27",
+  "updated_at": "2026-12-28 08:32 HKT",
+  "latest_date": "2026-12-28",
   "total_papers": 54,
-  "total_news": 62,
+  "total_news": 81,
   "days": [
+    {
+      "date": "2026-12-28",
+      "papers_count": 0,
+      "news_count": 19,
+      "headline": "视频生成一年实现跨代跃迁，创作者社区关注世界模型三维约束落地"
+    },
     {
       "date": "2026-12-27",
       "papers_count": 0,

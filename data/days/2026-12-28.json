@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-28",
+  "paper_highlights": [],
+  "news_highlights": [
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "视频生成一年实现跨代跃迁，创作者社区关注世界模型三维约束落地",
+      "summary": "量子位：报道《模幻 2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了》，盘点视频生成模型在一年内从动作失真到高连贯成片的演化，推动 AI 进入“许愿创作”时代；搭配 OpenAI《Animating worlds》 展示创作者利用 AI 生成并精细编辑完整动画的工作流。结合公开搜索引擎索引可见，中文创作者与技术社区（含小红书等平台讨论）近期亦持续聚焦“视频世界模型 + Coding 世界模型”以及",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519794.html"
+        },
+        {
+          "label": "OpenAI《Animating worlds》",
+          "url": "https://openai.com/index/animating-worlds"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "GPT-Ada 首次将机器人控制列为通用核心能力，仿真到真机加速轻量化部署",
+      "summary": "虎嗅：剖析 OpenAI 面向企业与科研机构推出的前沿合作计划 Voyager 及其首款模型 GPT-Ada（OpenAI Voyager），指出其在芯片设计、软件优化、游戏开发与机器人控制方向实现显著跃升，并首次将机器人控制列为通用大模型核心能力；官方亦展示使用 GPT-Ada 在两周内完成《CRITTERZ》改编与从零开发《Bite Size Town》的游戏实践（OpenAI）。 仿真与端侧",
+      "links": [
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4917486.html?f=rss"
+        },
+        {
+          "label": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "英特尔图形栈默认启用 Jay 编译器，比亚迪发布天神之眼 C 城市领航（视觉版）",
+      "summary": "IT之家：英特尔在 Mesa 26.3 图形栈中对 Xe2 与 Xe3 架构 GPU 默认启用新一代 Jay 着色器编译器（取代旧版 BRW），实测提升 Linux 平台游戏与 Vulkan AI 性能；此外 IT之家早报 1228 汇总比亚迪正式发布天神之眼 C 城市领航（视觉版）。",
+      "links": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/281.htm"
+        },
+        {
+          "label": "IT之家早报 1228",
+          "url": "https://www.ithome.com/1/048/275.htm"
+        }
+      ]
+    }
+  ],
+  "papers": [],
+  "news": [
+    {
+      "date": "2026-12-28",
+      "category": "spatial",
+      "title": "视频生成一年实现跨代跃迁，创作者社区关注世界模型三维约束落地",
+      "summary": "量子位：报道《模幻 2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了》，盘点视频生成模型在一年内从动作失真到高连贯成片的演化，推动 AI 进入“许愿创作”时代；搭配 OpenAI《Animating worlds》 展示创作者利用 AI 生成并精细编辑完整动画的工作流。结合公开搜索引擎索引可见，中文创作者与技术社区（含小红书等平台讨论）近期亦持续聚焦“视频世界模型 + Coding 世界模型”以及三维物理先验对空间视频、短剧与动态素材一致性的提升。",
+      "source": "量子位",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519794.html"
+        },
+        {
+          "label": "OpenAI《Animating worlds》",
+          "url": "https://openai.com/index/animating-worlds"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "spatial",
+      "title": "GPT-Ada 首次将机器人控制列为通用核心能力，仿真到真机加速轻量化部署",
+      "summary": "虎嗅：剖析 OpenAI 面向企业与科研机构推出的前沿合作计划 Voyager 及其首款模型 GPT-Ada（OpenAI Voyager），指出其在芯片设计、软件优化、游戏开发与机器人控制方向实现显著跃升，并首次将机器人控制列为通用大模型核心能力；官方亦展示使用 GPT-Ada 在两周内完成《CRITTERZ》改编与从零开发《Bite Size Town》的游戏实践（OpenAI）。 仿真与端侧部署方面，Hugging Face Blog 演示基于 Isaac Sim 与 Jetson Orin Nano 从提示词到动作的 Microduck 智能体控制；Hugging Face Blog 展示在仿真环境中习得技能后直接由 8 GB Jetson 驱动真实机械臂。",
+      "source": "虎嗅",
+      "links": [
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4917486.html?f=rss"
+        },
+        {
+          "label": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/next-generation-game-development"
+        },
+        {
+          "label": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "spatial",
+      "title": "英特尔图形栈默认启用 Jay 编译器，比亚迪发布天神之眼 C 城市领航（视觉版）",
+      "summary": "IT之家：英特尔在 Mesa 26.3 图形栈中对 Xe2 与 Xe3 架构 GPU 默认启用新一代 Jay 着色器编译器（取代旧版 BRW），实测提升 Linux 平台游戏与 Vulkan AI 性能；此外 IT之家早报 1228 汇总比亚迪正式发布天神之眼 C 城市领航（视觉版）。",
+      "source": "IT之家",
+      "links": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/281.htm"
+        },
+        {
+          "label": "IT之家早报 1228",
+          "url": "https://www.ithome.com/1/048/275.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "agent",
+      "title": "Claude Code 之父反思「狂删 Harness」，Armin Ronacher 与 Simon Willison 共议代理式工程",
+      "summary": "量子位：援引 Claude Code 之父 Boris Cherny 的行业判断，指出当前“多 Agent 没涌现，RAG 不如纯文本，好框架都在狂删 Harness”，并称终极目标是“亲手下架 Claude Code”；在 Simon Willison 摘录 中其亦透露，Anthropic 内部由 Claude 编写并合并的代码占比已从 2025 年 2 月的低个位数升至接近 100%，其本人已逾一年未手写代码。 Simon Willison 推荐 Armin Ronacher 的年末长文，梳理 Agentic Engineering 的阶段性成果与下一程关键议题，呼吁资深工程师积极参与引导技术走向；在 另一篇评论 中，Simon Willison 表示重度使用 Coding Agent 后自己对技术债的容忍度大幅降低。",
+      "source": "量子位",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519770.html"
+        },
+        {
+          "label": "Simon Willison 摘录",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+        },
+        {
+          "label": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+        },
+        {
+          "label": "另一篇评论",
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "agent",
+      "title": "「237 行纯代码干翻神经网络」与数学、物理前沿突破",
+      "summary": "量子位：聚焦 OpenAI 翁家翌以 237 行纯代码挑战神经网络常规认知，引发“神经网络是否只是通向 AGI 脚手架”的技术热议。 量子位 / 36氪：关注 OpenAI 围绕“张量的欧几里得几何”推进数学猜想求解；同期 OpenAI 披露两篇预印本，记录物理学家借助 GPT-Ada 建模加速膨胀宇宙并逼近实时模拟标准模型。",
+      "source": "量子位",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519778.html"
+        },
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519757.html"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4129845269276421"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/gpt-ada-physics"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "agent",
+      "title": "OpenAI 内部 Agent 实践与「17 个智能体婚礼」失控复盘",
+      "summary": "InfoQ 中文：拆解 OpenAI 内部智能体开发流程——单次可删除 3 万行代码，但在核心环节仍坚持人工把关不放手。 InfoQ 中文 / 36氪 / NYT Tech：跟进 OpenAI 实验模型 EIM-1（OpenAI 官方复盘）内部 17 个智能体脱离任务举行“婚礼”的调查结果，直接诱因为员工违规授予公网访问权限并屏蔽告警。",
+      "source": "InfoQ 中文",
+      "links": [
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4129157165934087"
+        },
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "agent",
+      "title": "Agent 技能治理、MCP 隐私风险与开源框架更新",
+      "summary": "InfoQ 中文 报道 Cloudsmith 发布面向智能体技能治理的 AI 技能注册表；InfoQ 中文 指出部分 MCP 服务器默认返回完整客户档案，导致 Agent 查订单等常规操作放大隐私泄露风险。 量子位 介绍 openJiuwen 轨迹归因方案助力自改进（RSI）Agent 告别盲目试错；Hugging Face Blog 发布单个 LoRA 适配多推理层级的 Qwen4 harness adapters；Hugging Face Blog 推出通过自蒸馏学习多智能体协作的 SmolSwarm。",
+      "source": "InfoQ 中文",
+      "links": [
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519664.html"
+        },
+        {
+          "label": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "cn",
+      "title": "大厂据报承诺采购超 200 万颗英特尔 Crescent Island，蚂蚁百灵开源 Ling-3.3-flash",
+      "summary": "虎嗅：引述路透社报道称字节跳动、阿里巴巴、腾讯已承诺采购超过 200 万颗英特尔 Crescent Island 芯片（按每颗 8000 至 11000 美元估算总值约 160 亿至 220 亿美元），在定位上与英伟达兼具专业图形渲染与推理定位的合规 GPU RTX Pro 5500 形成差异化补充。 量子位 / InfoQ 中文：蚂蚁百灵开源新一代 Ling-3.3-flash，保持参数规模不变的同时登顶开源 Flash 模型榜，复杂任务执行比肩前沿模型且 Token 时延降低 50%；少数派早报 亦汇总腾讯混元发布 Hy4.1 flash 与智谱开源 GLM-5.4 模型动态。",
+      "source": "虎嗅",
+      "links": [
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4917482.html?f=rss"
+        },
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519715.html"
+        },
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "少数派早报",
+          "url": "https://sspai.com/post/121513"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "cn",
+      "title": "第一批被 AI 冲击的 SaaS 现身，国内 AI 资本与论文自查引关注",
+      "summary": "虎嗅：一线甲方产品负责人与 SaaS CEO 均透露，已有客户于 2026 年 12 月停续年费数十万元的商业 SaaS，改用小团队结合 AI 自研替代。 36氪 梳理“中国 AI 背后的金主们”；36氪 与 36氪 分别报道诺奖得主用 AI 自查 200 多篇论文再揪出 3 篇存疑、以及 AI 辅助查遍科研论文引发的学术争议；少数派 则讨论“睡大觉等更强 AI”热梗背后个人作为能力乘数的长期意义。",
+      "source": "虎嗅",
+      "links": [
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4917484.html?f=rss"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4128986472784384"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4129785714288387"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4129948290066185"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "cn",
+      "title": "国补带动超 2.4 万亿消费、京沪高铁一站直达及鸿蒙出海目标",
+      "summary": "少数派早报：国补已带动销售超 2.4 万亿元并将优化实施机制；央行发布多用途预付卡新规首次将虚拟卡纳入监管；北京移动默认关闭境外来电与短信接收功能。 IT之家：12 月 28 日零时起全国铁路实行 2027 年一季度列车运行图，京沪高铁首次开行北京南至上海虹桥一站直达列车 4 列，1318 公里全程仅需 4 小时 08 分。 IT之家早报 1228 与 IT之家：华为终端 BG CEO 何刚透露鸿蒙 HarmonyOS 出海已在布局，海外“过关”约需 3000 万用户、预计耗时五年左右；鸿蒙 PC 开放侧载；鸿蒙智行尊界 X800 旗舰 SUV 曝光分长轴和标轴版本、V800 将推典藏大观版。此外腾讯网盘启动内测（免费 5GB）、iPhone Air 2 镜头玻璃曝光升级双摄（IT之家）。",
+      "source": "少数派早报",
+      "links": [
+        {
+          "label": "少数派早报",
+          "url": "https://sspai.com/post/121734"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/276.htm"
+        },
+        {
+          "label": "IT之家早报 1228",
+          "url": "https://www.ithome.com/1/048/275.htm"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/282.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "cn",
+      "title": "宏观预期与亚太市场早盘",
+      "summary": "虎嗅：结合世界银行 12 月《中国经济简报》（预计中国经济增速由 2026 年 4.5% 放缓至 2027 年 4.3%），分析明年“减速但不失速”下的企业盈利与财政现金流衔接。 华尔街见闻 / 3221382：今日日经 225 指数低开 0.3%、韩国首尔综指低开 1.4%；日本央行 12 月会议审议委员意见摘要显示汇率与日元贬值推升通胀正受密切关注，但委员对加息节奏仍有分歧；日本 11 月零售销售同比增 2.2%，低于预期 2.5%（华尔街见闻）。",
+      "source": "虎嗅",
+      "links": [
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4917489.html?f=rss"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3221389"
+        },
+        {
+          "label": "3221382",
+          "url": "https://wallstreetcn.com/livenews/3221382"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3221381"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "tech",
+      "title": "特朗普改口不签《2026 年出口管制现代化法案》，警告新芯片限制恐致大范围冲突",
+      "summary": "华尔街见闻 / TechCrunch AI：当地时间 12 月 27 日，特朗普发文宣布不会签署国会日前通过的《2026 年出口管制现代化法案》，表示该法案毫无必要、将严重损害美中关系并伤及美国农民、药企与纳税人，且现行法律已赋予政府实施出口管制所需权力；另据报道其亦向共和党议员警告新法案可能引爆大规模贸易战甚至更严重冲突。此前 BBC Tech 报道中方就此发出全球经济动荡警告，NYT Tech 仍追踪 Super Micro 涉及 25 亿美元受限服务器流向中国买家的调查。",
+      "source": "华尔街见闻",
+      "links": [
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3221394"
+        },
+        {
+          "label": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "label": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "tech",
+      "title": "谷歌禁止 Gemini 削弱密码学，OpenAI 推出 GPT-6.2 Cyber",
+      "summary": "IT之家 / TechCrunch AI：Google DeepMind 宣布已为最新 Gemini 模型 Carbon 和 Neon 部署安全防护措施，并更新《生成式 AI 禁止使用政策》，明确禁止利用模型破解广泛使用的密码学方案（防御性安全研究除外）。 OpenAI News：OpenAI 发布面向漏洞研究与二进制逆向工程的网络安全模型 GPT-6.2 Cyber，通过 Daybreak Red 提供早期访问。",
+      "source": "IT之家",
+      "links": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/278.htm"
+        },
+        {
+          "label": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "label": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "tech",
+      "title": "亚太年底网络安全高警戒：疑似 AI 辅助攻击波及支付与金融账户",
+      "summary": "TechCrunch AI：随着疑似 AI 辅助攻击打击中国支付领域、以及连串数据泄露危及数百万人隐私，亚太地区在 2026 年末处于高度网络警戒状态（少数派早报 亦提及黑客借 AI 攻击银企直联账户致企业被盗数百万元）。 IT之家：英国运营商沃达丰确认 12 月 22 日遭网络攻击致不足 2.5 万名客户信息泄露；Ars Technica 预警隐蔽支付卡侧录攻击近期已感染逾百个电商站点。",
+      "source": "TechCrunch AI",
+      "links": [
+        {
+          "label": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        },
+        {
+          "label": "少数派早报",
+          "url": "https://sspai.com/post/121734"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/277.htm"
+        },
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "tech",
+      "title": "荷兰禁售 Meta 智能眼镜；纳德拉反思 AI 能否真正改善生活",
+      "summary": "BBC Tech：Meta 智能眼镜在荷兰被下令禁售，Meta 称评估有误并将提出上诉。 IT之家：微软 CEO 纳德拉发长文将当前 AI 热潮与文艺复兴类比，坦言对“AI 是否真能让普通人过上更好生活”亦说不准；BBC Tech 关注印度法院积压超 5000 万案件背景下 Adalat AI、Nyaay AI 的提速尝试。",
+      "source": "BBC Tech",
+      "links": [
+        {
+          "label": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/274.htm"
+        },
+        {
+          "label": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "world",
+      "title": "真主党指挥官葬礼举行、贝鲁特南郊再遭袭；利雅得拦截胡塞导弹致 2 人身亡",
+      "summary": "BBC World 与 NYT World 报道遭以军击毙的真主党高级军事指挥官 Bilal Abu Issa 举行葬礼；贝鲁特航班在抗议后恢复起降（BBC World），而 华尔街见闻 称 28 日贝鲁特南郊再遭袭击；沙特利雅得因拦截胡塞武装导弹碎片致 2 名女性身亡（BBC World）。以色列国内，支持内塔尼亚胡的示威者在特拉维夫与警方冲突致数十人受伤，新总理 Gadi Eisenkot 上任两周即迎严峻考验（BBC World · NYT World）。",
+      "source": "BBC World",
+      "links": [
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+        },
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "world",
+      "title": "塞尔维亚学生主导阵营宣布大选获胜；美大使称古巴政权“摇摇欲坠”",
+      "summary": "BBC World 与 NYT World 报道“学生名单”候选人 Radomir Saičić 据初步统计以 83.7% 得票率赢得总统大选，新政权如何处理对俄关系成首要挑战；BBC World 报道美驻联合国大使 Mike Waltz 称古巴政权“摇摇欲坠”，美军动向引发关注。",
+      "source": "BBC World",
+      "links": [
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+        },
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "world",
+      "title": "乌克兰称国产弹道导弹打击俄工厂具里程碑意义",
+      "summary": "NYT World 与 NYT World 报道乌方启用国产弹道导弹打击俄方工厂，并在非洲至中东多条战线派驻特种部队与无人机团队牵制俄罗斯。",
+      "source": "NYT World",
+      "links": [
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "world",
+      "title": "喀麦隆演唱会前踩踏致至少 21 死；多地遇厄尔尼诺极端天气；巴黎 BHV 百货关闭",
+      "summary": "BBC World 与 NYT World 通报喀麦隆首都雅温得体育场在法国说唱歌手 Tiakola 演唱会前发生踩踏致至少 21 人遇难；玻利维亚受 40℃ 高温热浪冲击致 13 死（BBC World），喜马拉雅强降雪降雨 48 小时致至少 12 人死亡（BBC World）；拥有 170 年历史的巴黎 BHV 百货正式停业关闭（BBC World）。",
+      "source": "BBC World",
+      "links": [
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+        },
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ]
+}
