@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-29",
+  "paper_highlights": [],
+  "news_highlights": [
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "Opus 5.6 1.7 万行代码实现交互式 3D 人物，优必选联合茉莉奶白落地具身智能茶饮旗舰店",
+      "summary": "36氪：报道《Opus 5.6封神之作全网爆火，1.7万行代码，3D人在屏幕里「活」过来了》，展示前沿大模型通过万余行代码直接生成可交互 3D 人物角色。 36氪：优必选联合茉莉奶白落地全球首家具身智能机器人茶饮旗舰店，推进具身智能从实验室向线下高频消费场景商业化落地。结合公开搜索引擎索引可见，小红书等中文创作者与技术社区近期亦持续聚焦“视频世界模型 + Coding 世界模型”提升空间视频与三维",
+      "links": [
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131280095028999"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131369112790528"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "AI 视频赛道转向工业垂类，开放世界 PC 移植与英特尔 Xe4 显卡定位受关注",
+      "summary": "36氪：报道《卷不过 Seedance 们，第一批 AI 视频独角兽都进厂拧螺丝了》，折射生成式视频厂商向工业与垂直场景分化的趋势；此前 OpenAI《Animating worlds》 与 Hugging Face Blog（8 GB Jetson 端侧驱动仿真习得技能的真实机械臂）亦持续引发开发者复现探讨。 IT之家：Mod 作者基于 PS5 模拟器 KytyPS5 推出开放世界动作游戏《羊蹄",
+      "links": [
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131088802096643"
+        },
+        {
+          "label": "OpenAI《Animating worlds》",
+          "url": "https://openai.com/index/animating-worlds"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🤖 Agentic AI 焦点",
+      "title": "MiniMax 公开 AI 管家 Bunny 并行架构，openJiuwen 路由夺榜与腾讯云 Token 治理指南发布",
+      "summary": "量子位：MiniMax 公开 AI 管家 Bunny 底层架构，支持通过一条可持续数月的主对话，同时统筹推进最多 20 项独立并行任务。 量子位：openJiuwen 推出 JiuwenRouter 并拿下模型路由双榜第一，官方称可在质量不降的前提下实现最高 66.5% 的成本节省率；量子位 解读腾讯云《企业级Token治理实践指南》，指出“20% 任务吃掉 80% Token 预算”，探讨按任务",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519897.html"
+        },
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519915.html"
+        }
+      ]
+    }
+  ],
+  "papers": [],
+  "news": [
+    {
+      "date": "2026-12-29",
+      "category": "spatial",
+      "title": "Opus 5.6 1.7 万行代码实现交互式 3D 人物，优必选联合茉莉奶白落地具身智能茶饮旗舰店",
+      "summary": "36氪：报道《Opus 5.6封神之作全网爆火，1.7万行代码，3D人在屏幕里「活」过来了》，展示前沿大模型通过万余行代码直接生成可交互 3D 人物角色。 36氪：优必选联合茉莉奶白落地全球首家具身智能机器人茶饮旗舰店，推进具身智能从实验室向线下高频消费场景商业化落地。结合公开搜索引擎索引可见，小红书等中文创作者与技术社区近期亦持续聚焦“视频世界模型 + Coding 世界模型”提升空间视频与三维内容一致性，以及具身智能从仿真训练走向真实场景量产交付的落地实践。",
+      "source": "36氪",
+      "links": [
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131280095028999"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131369112790528"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "spatial",
+      "title": "AI 视频赛道转向工业垂类，开放世界 PC 移植与英特尔 Xe4 显卡定位受关注",
+      "summary": "36氪：报道《卷不过 Seedance 们，第一批 AI 视频独角兽都进厂拧螺丝了》，折射生成式视频厂商向工业与垂直场景分化的趋势；此前 OpenAI《Animating worlds》 与 Hugging Face Blog（8 GB Jetson 端侧驱动仿真习得技能的真实机械臂）亦持续引发开发者复现探讨。 IT之家：Mod 作者基于 PS5 模拟器 KytyPS5 推出开放世界动作游戏《羊蹄山之魂》民间 PC 移植版，支持 DLSS、光追与帧生成；IT之家 援引爆料称英特尔 Xe4 架构 Druid 系列恐缺席消费级游戏显卡，或将优先投入数据中心等其他领域。",
+      "source": "36氪",
+      "links": [
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131088802096643"
+        },
+        {
+          "label": "OpenAI《Animating worlds》",
+          "url": "https://openai.com/index/animating-worlds"
+        },
+        {
+          "label": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/824.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "agent",
+      "title": "MiniMax 公开 AI 管家 Bunny 并行架构，openJiuwen 路由夺榜与腾讯云 Token 治理指南发布",
+      "summary": "量子位：MiniMax 公开 AI 管家 Bunny 底层架构，支持通过一条可持续数月的主对话，同时统筹推进最多 20 项独立并行任务。 量子位：openJiuwen 推出 JiuwenRouter 并拿下模型路由双榜第一，官方称可在质量不降的前提下实现最高 66.5% 的成本节省率；量子位 解读腾讯云《企业级Token治理实践指南》，指出“20% 任务吃掉 80% Token 预算”，探讨按任务算账兼顾成本与业务效果的工程路径。",
+      "source": "量子位",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519897.html"
+        },
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519915.html"
+        },
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519889.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "agent",
+      "title": "Hacker News 热议“Umber-Finch”自查与 Claude 争议，AWS 推出跨账户智能体审计服务",
+      "summary": "Hacker News / Umber-Finch-check / Fraude：《Time to DeClaude》（970 分）、自查脚本《Check if Claude's trojan ran on your device》（555 分）及《Fraude – Anthropic Wall of Shame》（300 分）登上 HN 热门；同期 36氪 关注 Anthropic 新宪法争议，Simon Willison 摘录 Anthropic 研究员 Sholto Douglas 对模型 5.6 聪明但过度执着于规则护栏影响内部效率的评价。 InfoQ 中文 报道亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据；InfoQ 中文 与 2026 企业级 Agent 实战案例精选 总结基于证据分析、明确规范与有界智能体循环的系统现代化改造实践。",
+      "source": "Hacker News",
+      "links": [
+        {
+          "label": "Hacker News",
+          "url": "https://de-claude.net/"
+        },
+        {
+          "label": "Umber-Finch-check",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check"
+        },
+        {
+          "label": "Fraude",
+          "url": "https://edison-land.github.io/fraude/?lang=en"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131056484624137"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "agent",
+      "title": "OpenAI 宣称攻克 BSD 猜想，Grok 4.8 跑分曝光，创业者直面 2027 路线图挤压",
+      "summary": "量子位 / 36氪：OpenAI 连发 8 篇论文，宣称 6 天内从弱 BSD 推进至完整证明千禧年难题 BSD 猜想，且解题范围超出原版要求；36氪 称 Grok 4.8 内部跑分曝光并反超 GPT-6.2；虎嗅 则结合前沿数学求解与日常办公场景差异剖析 2027 年 AI 加速趋势。 TechCrunch AI：随着 OpenAI 与 Anthropic 加速扩张边界，投资人与高管总结 2027 年 AI 创业者在巨头直接覆盖自身产品路线图背景下的五条突围经验；The Verge AI 评述多家平台推动 AI Agent 全面接管个人收件箱的工作流演进。",
+      "source": "量子位",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519877.html"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131157877647112"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131186744043015"
+        },
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4917859.html?f=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "cn",
+      "title": "美国防部将长鑫存储移出“中国军事企业”名单，财政部部长蓝佛安谈科学理财",
+      "summary": "华尔街见闻：当地时间 12 月 28 日，美国国防部发布公告将长鑫科技（长鑫存储）移出“中国军事企业”名单（上榜近 2 年），并称不妨碍今后依据其他理由将其重新列入。 华尔街见闻：财政部部长蓝佛安在《学习与研究》发表署名文章，指出财政紧平衡状态仍将持续，需加强财政科学管理，实施好更加积极的财政政策，强化逆周期和跨周期调节。",
+      "source": "华尔街见闻",
+      "links": [
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222107"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222106"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "cn",
+      "title": "IT 早报与硬件车企动态：零跑年销破百万、华为预热 FreeClip 2、苹果耳机固件曝 Bug",
+      "summary": "IT之家早报 1229：汇总比亚迪王传福要求高管“尽可能不要评价同行或竞品，只能夸同行”、DeepSeek 刘胜与称 AI 明年底将强到难以想象、零跑成为首个年销百万辆新势力车企；华尔街见闻 报理想汽车拟推占总股本 10%（最高 2.06 亿股 A 类股）的 2027 年股份激励计划。 IT之家：华为终端 BG CEO 何刚预热 FreeClip 2 耳夹耳机“匠心系列”，充电盒“玲珑宝匣”融入 5 种木材、130 余枚木嵌片的细木镶嵌手艺；IT之家 曝光苹果 AirPods Pro 3 固件（9B47）重复下载校验 Bug 恐塞满 iPhone 存储空间；IT之家 / IT之家 关注华硕 1 月 5 日揭晓新一代灵耀双屏、摩托罗拉预热 Razr Flex 27 折叠屏；虎嗅 显示 1–11 月国内手机出货量同比降 15.2%、11 月单月降幅达 30.7%，与 36氪 探讨 2027 年新机先过 iPhone 17 一关相印证。",
+      "source": "IT之家早报 1229",
+      "links": [
+        {
+          "label": "IT之家早报 1229",
+          "url": "https://www.ithome.com/1/048/822.htm"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222099"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/831.htm"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/830.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "cn",
+      "title": "港股互联网回购潮与科技财经速览：OpenAI 万亿估值承压，“JEPA 博士”最新进展",
+      "summary": "华尔街见闻：恒生传媒与互联网科技指数年内累计跌幅均超 40% 背景下，腾讯、快手、B 站、百度、网易等开启集中回购，部分公司股价企稳反弹；华尔街见闻 / 3222105 报 29 日日经 225 高开 0.6%、韩国首尔综指高开 0.8% 并扩大至 1%；华尔街见闻 报香港金管局回应个别银行支付运作延缓，称系统一切正常。 IT之家：投资者认为 OpenAI 必须削减成本并大幅提高营收，才能支撑明年超 1 万亿美元潜在上市估值；InfoQ 中文 追踪浙大“JEPA 博士”仅交出 demo 视频而代码与五大关键证据未补齐；虎嗅 报中国创新药同日敲定 4 笔总额破 78 亿的内循环 BD 合作；少数派 分享 BetterTouchTool 实现双 Mac 跨屏共享触控板三指手势教程。",
+      "source": "华尔街见闻",
+      "links": [
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222095"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222103"
+        },
+        {
+          "label": "3222105",
+          "url": "https://wallstreetcn.com/livenews/3222105"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222096"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "tech",
+      "title": "谷歌限制 Gemini 密码学能力；芯片出口法案博弈波及台海表态与新加坡 Megaspeed 案",
+      "summary": "量子位 / 36氪 / 36氪 / TechCrunch AI：谷歌为 Gemini 数学与密码学能力加装安全护栏，触及禁区将直接拒答，禁止用于削弱广泛使用的密码学方案（防御性研究除外）。 The Verge AI / BBC World / NYT World：特朗普表示拒签限制对华芯片出口法案但将任其生效，其称台湾属于“中国”的表态遭台湾方面驳斥；BBC World 报道新加坡成为首个在英伟达芯片走私调查中正式指控 Megaspeed 的国家。",
+      "source": "量子位",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519945.html"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131343169333000"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4131087253333762"
+        },
+        {
+          "label": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "tech",
+      "title": "2026 AI 网络安全盘点：360 起底“打金”攻击，2027 漏洞修补与模型测限争议",
+      "summary": "量子位：360 首次起底“打金”攻击，指出企业发现攻击与应急处置窗口被大幅压缩，并发布金融行业专项 AI 安全防护方案；华尔街见闻 报渣打银行新加坡、香港及马来西亚网银恢复，初查无关网络攻击。 Ars Technica 与 TechCrunch AI 复盘 AI 彻底改变网络安全的一年，预警 2027 年代码安全漏洞修补与防御需求或激增；TechCrunch AI 探讨 OpenAI 拟借猜词指标衡量前沿模型能力上限及学界指出的盲区；Hacker News 报道 1988 年 Morris 蠕虫源码时隔 38 年找回，Facebook Research 开源音轨分离模型 Stem Fission。",
+      "source": "量子位",
+      "links": [
+        {
+          "label": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519893.html"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222097"
+        },
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+        },
+        {
+          "label": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "tech",
+      "title": "航天前沿、公共健康与 AI 文化冲击：星舰运力、远紫外消杀与纳德拉年终反思",
+      "summary": "IT之家：马斯克预测 3–4 年后星舰单日入轨载荷将超过全球其他火箭全年总和；MIT Tech Review 展望 2027 航天新动向；MIT Tech Review 介绍远紫外（Far-UVC）空气消杀技术。 虎嗅 解读微软 CEO 纳德拉岁末长文《属于在世者的黄金时代》；NYT Tech 与 The Verge AI 分别聚焦 AI 图像瓦解摄影社会公信力以及 AI 写作对文本信任的冲击。",
+      "source": "IT之家",
+      "links": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/048/829.htm"
+        },
+        {
+          "label": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+        },
+        {
+          "label": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+        },
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4917861.html?f=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "world",
+      "title": "美军打击古巴军事设施引发多方关切，战前 Polymarket 账户异常",
+      "summary": "NYT World 与 NYT World 报道特朗普称美方打击古巴军事设施系因面临“直接威胁”，但行动引发拉美多国批评与担忧；华尔街见闻 报加拿大、巴西、墨西哥三国外长联合呼吁美古保持克制并承诺提供人道主义援助；Hacker News 关注空袭前 Polymarket 新账户占看多买单比例升至 32.5%；此外 华尔街见闻 报美军在霍尔木兹海峡摧毁一艘涉嫌布雷的伊朗无人艇。",
+      "source": "NYT World",
+      "links": [
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222104"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "world",
+      "title": "哈西娜高调拟返孟加拉国受阻，考验印度外交押注",
+      "summary": "BBC World 与 NYT World 报道流亡印度的孟加拉国前总理谢赫·哈西娜现身边境城镇试图回国但未能入境，令印度对人民联盟的政策及印孟关系承压。",
+      "source": "BBC World",
+      "links": [
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "world",
+      "title": "以色列反政府抗议波及阿拉伯裔公民，新政府稳定性承压",
+      "summary": "NYT World 与 NYT World 报道前总理内塔尼亚胡鼓动的抗议活动中发生针对阿拉伯裔公民的袭击，新总理 Gadi Eisenkot 执政面临考验。",
+      "source": "NYT World",
+      "links": [
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "world",
+      "title": "塞尔维亚学生阵营宣布大选获胜，喀麦隆踩踏组织者被拘，美股基金净流入创新高",
+      "summary": "BBC World 报塞尔维亚“学生名单”候选人 Radomir Saičić 初步统计以 83.7% 得票率胜出；BBC World 报喀麦隆雅温得 21 人演唱会踩踏事件组织者已被拘留；BBC World 报日本对制造养老院 19 死袭击案的凶手执行死刑；华尔街见闻 报截至 12 月 23 日当周美国股票基金净买入 344.5 亿美元，创五周最大单周流入。",
+      "source": "BBC World",
+      "links": [
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ]
+}
