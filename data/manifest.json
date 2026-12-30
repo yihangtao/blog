@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-12-29 09:31 HKT",
-  "latest_date": "2026-12-29",
+  "updated_at": "2026-12-30 08:31 HKT",
+  "latest_date": "2026-12-30",
   "total_papers": 54,
-  "total_news": 96,
+  "total_news": 112,
   "days": [
+    {
+      "date": "2026-12-30",
+      "papers_count": 0,
+      "news_count": 16,
+      "headline": "Sand.ai 开源视频模型 MAGI-2 全套代码与权重，通用物理基础模型将工业仿真提速千倍"
+    },
     {
       "date": "2026-12-29",
       "papers_count": 0,

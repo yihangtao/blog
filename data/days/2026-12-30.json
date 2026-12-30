@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-30",
+  "paper_highlights": [],
+  "news_highlights": [
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "Sand.ai 开源视频模型 MAGI-2 全套代码与权重，通用物理基础模型将工业仿真提速千倍",
+      "summary": "量子位 QbitAI：Sand.ai 宣布开源新一代视频模型 MAGI-2，放出全套代码与权重，并推进国产算力快速适配。 量子位 QbitAI：全球首个通用物理基础模型发布，宣称将工业仿真提速 1000 倍，打通设计、仿真与制造全闭环，为工业仿真开辟新 Scaling 维度。",
+      "links": [
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520025.html"
+        },
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/519952.html"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "具身智能与机器人密集落地：Dodopod 开源、何小鹏看多人形机器人盈利、清洁机器人纳入国补",
+      "summary": "量子位 QbitAI：RoboScience 机器科学免费开放 Dodopod 咚咚包，支持仅用三步交互教会机器人新技能。 TechCrunch AI：小鹏汽车创始人兼 CEO 何小鹏接受 TechCrunch 采访表示，预计公司人形机器人业务将在三到四年内比汽车业务更赚钱；华尔街见闻 报 2027 年“两新”政策正式将家庭清洁机器人纳入补助范围。 IT之家：三星打破子公司 Semes 二十余年独",
+      "links": [
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/519999.html"
+        },
+        {
+          "label": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "空间硬件生态与仿真技术延伸",
+      "summary": "BBC Tech 盘点 2027 年最受关注的五大消费科技新品，重点涵盖 VR 眼镜、新一代 Xbox 与 116 英寸巨幕电视；IT之家 报影石 Insta360 GO Ultra 口袋相机推出 Hello Kitty 白色光变联名版（1 月 5 日开售）。 近期 OpenAI《Animating worlds》（AI 驱动可完整编辑动画制作）、Hugging Face Blog（Isaac S",
+      "links": [
+        {
+          "label": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/452.htm"
+        }
+      ]
+    }
+  ],
+  "papers": [],
+  "news": [
+    {
+      "date": "2026-12-30",
+      "category": "spatial",
+      "title": "Sand.ai 开源视频模型 MAGI-2 全套代码与权重，通用物理基础模型将工业仿真提速千倍",
+      "summary": "量子位 QbitAI：Sand.ai 宣布开源新一代视频模型 MAGI-2，放出全套代码与权重，并推进国产算力快速适配。 量子位 QbitAI：全球首个通用物理基础模型发布，宣称将工业仿真提速 1000 倍，打通设计、仿真与制造全闭环，为工业仿真开辟新 Scaling 维度。",
+      "source": "量子位 QbitAI",
+      "links": [
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520025.html"
+        },
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/519952.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "spatial",
+      "title": "具身智能与机器人密集落地：Dodopod 开源、何小鹏看多人形机器人盈利、清洁机器人纳入国补",
+      "summary": "量子位 QbitAI：RoboScience 机器科学免费开放 Dodopod 咚咚包，支持仅用三步交互教会机器人新技能。 TechCrunch AI：小鹏汽车创始人兼 CEO 何小鹏接受 TechCrunch 采访表示，预计公司人形机器人业务将在三到四年内比汽车业务更赚钱；华尔街见闻 报 2027 年“两新”政策正式将家庭清洁机器人纳入补助范围。 IT之家：三星打破子公司 Semes 二十余年独家供应铁饭碗，首次联合全球内存测试分选机龙头 TechWing 研发新一代“内存挑拣机器人”（Memory Test Handler）。",
+      "source": "量子位 QbitAI",
+      "links": [
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/519999.html"
+        },
+        {
+          "label": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222866"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/456.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "spatial",
+      "title": "空间硬件生态与仿真技术延伸",
+      "summary": "BBC Tech 盘点 2027 年最受关注的五大消费科技新品，重点涵盖 VR 眼镜、新一代 Xbox 与 116 英寸巨幕电视；IT之家 报影石 Insta360 GO Ultra 口袋相机推出 Hello Kitty 白色光变联名版（1 月 5 日开售）。 近期 OpenAI《Animating worlds》（AI 驱动可完整编辑动画制作）、Hugging Face Blog（Isaac Sim 与 Jetson Orin Nano 上的 Microduck 智能体控制）及 Hugging Face Blog（8 GB Jetson 端侧驱动仿真习得技能的真实机械臂）持续获社区关注；通过公开搜索引擎索引亦可见，小红书等创作者与技术社区近期持续围绕“世界模型物理一致性”“iPhone / 头显空间视频拍摄剪辑工作流”与“具身智能 VLA / Sim-to-Real 实践”展开讨论（基于公开索引摘要，未绕过登录墙）。",
+      "source": "BBC Tech",
+      "links": [
+        {
+          "label": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/452.htm"
+        },
+        {
+          "label": "OpenAI《Animating worlds》",
+          "url": "https://openai.com/index/animating-worlds"
+        },
+        {
+          "label": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "agent",
+      "title": "Claude Desktop 移除“Umber Finch”静默设备扫描模块，Claude 办公套件再引争议",
+      "summary": "The Verge AI / 少数派 / 36氪：中国开发者 WildVariable 曝光 Claude Desktop 客户端内置未披露的“Umber Finch”模块并静默收集设备信息，引发强烈隐私反弹后，Anthropic 已紧急移除该模块；36氪 同时关注 Anthropic 研究员 Tao Lin 提出“人类或将永久失业”的激进预言。 The Verge AI：深度实测 Claude 文档与幻灯片办公套件，指出其贴近聊天协作流但恐加速职场“AI Slop（低质内容泛滥）”。",
+      "source": "The Verge AI",
+      "links": [
+        {
+          "label": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        },
+        {
+          "label": "少数派",
+          "url": "https://sspai.com/post/121835"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4132652164736520"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4133203218179844"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "agent",
+      "title": "OpenAI 推 iPhone 端侧开发 App 并传酝酿卖芯片，DeepSeek 作者热议华为算力与 Agent 速度",
+      "summary": "量子位 QbitAI：OpenAI 推出用 iPhone 直接开发 App 的新功能，进一步降低移动端应用开发门槛；36氪 称 OpenAI 正筹备对外销售芯片；36氪 分析 AI Agent 正开始替用户直接绕开传统平台的推荐算法。 量子位 QbitAI：DeepSeek《才华埋昨天》作者感叹“Agent 一天，地上一年”，称今年部署了大量华为算力卡，“感觉处在人类黄金时代”。 36氪 / 36氪：Wolfram 劝告年轻人避免只专精一门技术，称照需求写代码的程序员正被加速替代；同时“AI 蓝领”赛道跑出 36 家公司与 5 家独角兽。",
+      "source": "量子位 QbitAI",
+      "links": [
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520014.html"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4132700588434945"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4132828924618504"
+        },
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/519988.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "agent",
+      "title": "企业 Agent 记忆与自建浪潮：一线业务掌握主动权，开发者重审技术债",
+      "summary": "InfoQ 中文 / InfoQ 中文 / InfoQ 中文：出海企业正从“问数”迈向让业务一线自建 Agent；Clipto 首席科学家韩玫指出竞争焦点正从“谁的模型强”转向“谁的记忆留得住”；Amazon Quick 助力跨境电商用 AI 提效。 Simon Willison / Simon Willison / Simon Willison：推荐 Armin Ronacher 的 Agentic Engineering 年终长文，认为此时更需要资深工程师参与塑造生态；并分享自己重度使用 Coding Agent 后对技术债的容忍度大幅降低，以及完成 25 天 Datasette 视频日历的工程复盘。",
+      "source": "InfoQ 中文",
+      "links": [
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "cn",
+      "title": "2027 年“两新”国补政策落地：家电手机燃油车退出，新能源与清洁机器人接棒",
+      "summary": "IT之家早报 1230 / 36氪 / 华尔街见闻：发改委、财政部正式印发 2027 年“两新”政策通知，冰箱、电视、手机及燃油车退出补贴范围（新能源车补贴最高省 2 万元），新购新能源乘用车、皮卡及家庭清洁机器人获纳入支持；同步延续四项贷款贴息政策至 2027 年底，中央财政向国家融资担保基金增资 100 亿元。",
+      "source": "IT之家早报 1230",
+      "links": [
+        {
+          "label": "IT之家早报 1230",
+          "url": "https://www.ithome.com/1/049/448.htm"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4133249661249287"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222866"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "cn",
+      "title": "国产算力与全球芯片格局：摩尔线程发 96GB MTT S180，长鑫移出美涉军名单，谷歌 TPU 逼近英伟达",
+      "summary": "IT之家早报 1230：摩尔线程在 MUSA 开发者大会发布 96GB 超大显存全功能显卡 MTT S180；日媒关注中国 AI 正加速向华为半导体集结；美国国防部正式将长鑫存储移出“中国军事企业”名单。 虎嗅：剖析英伟达 AI 芯片霸主地位松动，消息称谷歌预计 2027 年在台积电等代工厂的 TPU 芯片产量将大致追平英伟达并扩大外销。",
+      "source": "IT之家早报 1230",
+      "links": [
+        {
+          "label": "IT之家早报 1230",
+          "url": "https://www.ithome.com/1/049/448.htm"
+        },
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4918245.html?f=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "cn",
+      "title": "互联网与金融财报动向：Booking 收缩内地境内住宿预订，陆金所预亏最高 30 亿美元",
+      "summary": "虎嗅：Booking.com 宣布自 2027 年 1 月 1 日起停止通过中国网站及 App 接受内地用户新提交的境内住宿预订（境外预订不受影响）；36氪独家 报方源资本以约 25 亿元估值收购精品咖啡品牌 M Stand。 华尔街见闻：陆金所港交所公告预计 2026 年净亏损 169.9 亿至 196.9 亿元人民币（最高约 30 亿美元），拟大幅缩减或退出高风险零售信贷业务、转向消费金融；华尔街见闻 / 3222863 报年内可转债发行 868.52 亿元（战略新兴产业占比超六成），现货黄金较年初历史高位回落 35.46% 至 3613.36 美元/盎司带动深圳水贝购金人气大增。",
+      "source": "虎嗅",
+      "links": [
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4918247.html?f=rss"
+        },
+        {
+          "label": "36氪独家",
+          "url": "https://36kr.com/p/4132645008107012"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222856"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222868"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "cn",
+      "title": "消费电子与车企动态：iOS 27.3 相册高亮、One UI 9.5 构图建议、广汽变卖股权补血",
+      "summary": "IT之家 / 1/049/447 / 1/049/451：苹果 iOS 27.3 测试相册“在图库中显示”8 款高亮提示效果；三星 One UI 9.5 曝光“一键取景”实时构图建议；摩托罗拉宽屏折叠机 Razr Flex 27 现身欧洲电商（5000mAh 电池 + 165Hz 屏）。 虎嗅：广汽 11 月销量同比大跌 30.11%，拟作价 21.93 亿元转让广汽商贸物流 51% 股权填补亏损；少数派 发布社区速递 172（热议国行 Apple 智能与派友 AI 账单）及 少数派 胶片摄影日志应用 LightLog。",
+      "source": "IT之家",
+      "links": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/453.htm"
+        },
+        {
+          "label": "1/049/447",
+          "url": "https://www.ithome.com/1/049/447.htm"
+        },
+        {
+          "label": "1/049/451",
+          "url": "https://www.ithome.com/1/049/451.htm"
+        },
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4918243.html?f=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "tech",
+      "title": "重大安全警报：谷歌两款 Gemini 4 模型代码被盗、FBI 介入；全球银企直联遭 AI 攻击潮",
+      "summary": "NYT Tech / IT之家 / 虎嗅（AI前线） / 虎嗅（机器之心）：谷歌证实圣诞节期间黑客利用员工凭证漏洞攻入云端测试环境，窃取 Gemini 4 Carbon（专注网络安全与前沿编程）与 Gemini 4 Hydrogen 部分代码副本，消息称 FBI 已介入调查；这是首次有主流 AI 厂商确认核心专有模型代码遭外部盗窃，谷歌同时警告近期存在针对其模型的蒸馏企图。 InfoQ 中文 / 华尔街见闻 / InfoQ 中文：全球金融系统遭遇 AI 攻击潮，中国公安部刑侦局通报银企直联遭 AI 攻击（已有企业被盗划数百万元），多国政府呼吁民众备好现金；鉴于 AI 攻击速度远超人工补丁部署，Cisco 与 OpenAI 决定以 AI 接管自动化防御。 MIT Tech Review 发布 2027 年网络安全四大预测；IT之家 报韩国今年前 11 个月个人信息泄露事件报告达 1508 起，为 2025 年全年的 3.4 倍。",
+      "source": "NYT Tech",
+      "links": [
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/450.htm"
+        },
+        {
+          "label": "虎嗅（AI前线）",
+          "url": "https://www.huxiu.com/article/4918249.html?f=rss"
+        },
+        {
+          "label": "虎嗅（机器之心）",
+          "url": "https://www.huxiu.com/article/4918244.html?f=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "tech",
+      "title": "五大 AI 巨头 CEO 明年 2 月赴国会作证；Meta AI 掌门私下言论录音泄露",
+      "summary": "NYT Tech / IT之家 / The Verge AI：美国众议院能源与商务委员会宣布将于 2027 年 2 月 9 日 召开 AI 安全听证会，马斯克、奥尔特曼、阿莫迪、扎克伯格与皮查伊五位掌门人将首次同台接受民主党主导的新众议院质询，聚焦具有法律约束力的 AI 安全标准与数据中心电价监管。 NYT Tech / The Verge AI / TechCrunch AI：Meta 29 岁首席 AI 官 Alexandr Wang 私下聚会录音流出，其在闭门场合称人类将被 AI 全面替代并进入无需工作的后 AI 社会，引发舆论争议。",
+      "source": "NYT Tech",
+      "links": [
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/049/449.htm"
+        },
+        {
+          "label": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+        },
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "tech",
+      "title": "芯片走私案调查、英伟达初创版图与游戏隐私条款争议",
+      "summary": "NYT Tech：《纽约时报》披露内部文件，还原新加坡 Megaspeed 高管如何将公司打造成对华输送英伟达 AI 芯片的渠道（新加坡日前已提起指控）；TechCrunch AI 盘点英伟达 2023 年以来逾百家 AI 与机器人投资清单；TechCrunch AI 预测 2027 年模型调用降价但前沿基座构建更趋昂贵。 The Verge AI：索尼被曝已连续数月利用 PlayStation 用户个人数据训练 AI，直到上周才更新通知告知玩家；NYT Tech 报 Theranos 创始人 Elizabeth Holmes 请求推翻定罪案在加州圣何塞联邦法院推进新听证。",
+      "source": "NYT Tech",
+      "links": [
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+        },
+        {
+          "label": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+        },
+        {
+          "label": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        },
+        {
+          "label": "The Verge AI",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "world",
+      "title": "安理会就美军打击古巴激辩，中俄强烈谴责、LNG 船改道避险",
+      "summary": "BBC World 与 NYT World 报道美国大使在联合国紧急会议上为打击哈瓦那造船厂辩护，联合国秘书长古特雷斯指美方违反国际法，中俄强烈谴责；BBC World 报美国民主党推动战争权力法案拟限制军费，华尔街见闻 报特朗普称美国对古巴耐心并非无限；NYT World 与 NYT World 分别聚焦古巴国内停电与物资短缺，以及美方动武对亚洲地缘格局的影响；华尔街见闻 报空袭后已有两艘液化天然气运输船改道绕行尤卡坦海峡。",
+      "source": "BBC World",
+      "links": [
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
+        },
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "world",
+      "title": "俄导弹越境芬兰获普京罕见致歉，中东真主党重建与红海港口空袭受瞩",
+      "summary": "NYT World 报道俄罗斯导弹飞越芬兰并被击落后，普京罕见致歉但未能打消北欧戒备；NYT World 报乌军连续打击交通线令克里米亚进一步孤立；NYT World 调查指出真主党正利用叙利亚前政权遗留武器重建军力；NYT World 报胡塞武装称沙特空袭也门穆哈港致数十人死伤；BBC World 报联合国对苏丹—埃塞俄比亚边境冲突外溢发出警报。",
+      "source": "NYT World",
+      "links": [
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "world",
+      "title": "标普 500 现年内首次“死亡交叉”，亚太早盘承压，美极端天气致死",
+      "summary": "华尔街见闻 / 3222869 / 3222870 报 AI 担忧与美债收益率推升市场波动，标普 500 现年内首次“死亡交叉”而网络安全股普涨；30 日日经 225 低开 0.2%、韩国首尔综指低开 1.5%，SK 海力士跌 3%。BBC World 报美国东北部风暴致 4 人死亡、西海岸面临新一轮强风暴；BBC World 报加州锡克教寺庙枪击案致 1 死 5 伤；BBC World 报 11 岁男童正式出任蒙古最高佛教领袖。",
+      "source": "华尔街见闻",
+      "links": [
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3222866"
+        },
+        {
+          "label": "3222869",
+          "url": "https://wallstreetcn.com/livenews/3222869"
+        },
+        {
+          "label": "3222870",
+          "url": "https://wallstreetcn.com/livenews/3222870"
+        }
+      ]
+    }
+  ]
+}
