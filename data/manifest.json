@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30 08:31 HKT",
+  "updated_at": "2026-12-30 09:32 HKT",
   "latest_date": "2026-12-30",
-  "total_papers": 54,
+  "total_papers": 56,
   "total_news": 112,
   "days": [
     {
       "date": "2026-12-30",
-      "papers_count": 0,
+      "papers_count": 2,
       "news_count": 16,
-      "headline": "Sand.ai 开源视频模型 MAGI-2 全套代码与权重，通用物理基础模型将工业仿真提速千倍"
+      "headline": "VILM: Voxel-Indexed Latent Memory for Video World Models"
     },
     {
       "date": "2026-12-29",

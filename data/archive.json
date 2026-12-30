@@ -1,5 +1,31 @@
 [
   {
+    "kind": "paper",
+    "date": "2026-12-30",
+    "route": "Spatial Video Generation",
+    "subroute": "Spatial Memory & Persistent World Models",
+    "method": "VILM",
+    "title": "Voxel-Indexed Latent Memory for Video World Models",
+    "arxiv_id": "2612.43557",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2026-12-30",
+    "route": "Agentic World Generation",
+    "subroute": "Code-to-Video & Programmatic World Models",
+    "method": "Evo4D",
+    "title": "Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+    "arxiv_id": "2612.45392",
+    "venue": "",
+    "website": "",
+    "code": "https://jzr99.github.io/Evo4D/",
+    "takeaway": ""
+  },
+  {
     "kind": "news",
     "date": "2026-12-30",
     "category": "spatial",

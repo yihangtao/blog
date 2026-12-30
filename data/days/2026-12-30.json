@@ -1,6 +1,37 @@
 {
   "date": "2026-12-30",
-  "paper_highlights": [],
+  "paper_highlights": [
+    {
+      "kind": "recon",
+      "tag": "📄 精选论文",
+      "title": "Evo4D (Oxford VGG)",
+      "arxiv_id": "2612.45392",
+      "summary": "核心突破：针对相机可控视频生成模型仅被动缓存历史观测、物体出画后动态即停滞的问题，提出将底层世界显式表示为 Blender 可执行 4D 场景程序的智能体框架。 亮点：编码智能体（Coding Agent）从首帧与文本重建可见 3D 场景并延展至未见区域，通过脚本化运动与物理仿真持续演化全局动态，再由独立评审智能体（Critic Agent）依据输入细则开展闭环审计与修正。随后多路虚拟相机沿目标轨迹渲染代理视频，交由现成视频扩散模型转为写实画面，使出画动态持续推进且多视角空间严格一致。论文同步推出 GloMo-Be",
+      "links": [
+        {
+          "label": "arXiv:2612.45392",
+          "url": "https://arxiv.org/abs/2612.45392"
+        },
+        {
+          "label": "Website",
+          "url": "https://jzr99.github.io/Evo4D/"
+        }
+      ]
+    },
+    {
+      "kind": "video",
+      "tag": "📄 精选论文",
+      "title": "VILM",
+      "arxiv_id": "2612.43557",
+      "summary": "核心突破：针对显式 RGB 3D 记忆需反复执行“渲染为图像 + VAE 重编码”才能为新视角提供条件的计算瓶颈，提出直接构建在隐空间上的体素索引记忆框架（Voxel-Indexed Latent Memory）。 亮点：将隐空间观测与源视角几何共同存入稀疏体素，面对目标相机时直接筛选可见体素条目，并通过目标视角条件注意力聚合生成目标对齐的隐特征，彻底省去 RGB 渲染与 VAE 重编码开销。系统将新生成潜变量写回并压缩以控制内存增长，同时复用同一轮可见性查询召回历史关键帧，在 RealEstate10K 与 DL",
+      "links": [
+        {
+          "label": "arXiv:2612.43557",
+          "url": "https://arxiv.org/abs/2612.43557"
+        }
+      ]
+    }
+  ],
   "news_highlights": [
     {
       "kind": "news",
@@ -51,7 +82,32 @@
       ]
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "date": "2026-12-30",
+      "route": "Spatial Video Generation",
+      "subroute": "Spatial Memory & Persistent World Models",
+      "method": "VILM",
+      "title": "Voxel-Indexed Latent Memory for Video World Models",
+      "arxiv_id": "2612.43557",
+      "venue": "",
+      "website": "",
+      "code": "",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-30",
+      "route": "Agentic World Generation",
+      "subroute": "Code-to-Video & Programmatic World Models",
+      "method": "Evo4D",
+      "title": "Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+      "arxiv_id": "2612.45392",
+      "venue": "",
+      "website": "",
+      "code": "https://jzr99.github.io/Evo4D/",
+      "takeaway": ""
+    }
+  ],
   "news": [
     {
       "date": "2026-12-30",
