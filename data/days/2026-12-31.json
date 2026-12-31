@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-31",
+  "paper_highlights": [],
+  "news_highlights": [
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "高德发布具身仿真平台 ABot-Sim 0，蚂蚁灵波完成 60 亿元 A 轮融资，小米与元点机器人加速真机落地",
+      "summary": "量子位 QbitAI：阿里巴巴旗下高德正式发布具身仿真平台 ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超 90%。 虎嗅：12 月 29 日，蚂蚁集团旗下具身智能公司蚂蚁灵波宣布完成 60 亿元 A 轮融资（较 8 月传出的 15 亿元拟募资额扩大四倍），深创投、君联资本、春华资本、中信证券投资等 20 余家机构参投，成今年国内具身智能领域规模最高的融资之一。 量子位 Qbit",
+      "links": [
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520106.html"
+        },
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4918636.html?f=rss"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "硅谷供应链迎国产空间相机，OpenAI 初代机器人负责人转向大模型编程路线",
+      "summary": "量子位 QbitAI：国产空间相机抢先打入硅谷供应链，仅鸡蛋大小即可实现 5 毫米精度与 30 米测距不衰减，有望缓解空间采集与具身数据荒。 量子位 QbitAI：OpenAI 初代机器人负责人“倒戈”发声，认为端到端学习十年不如让大模型替人写代码，“今天慢的，明天就会变快；今天贵的，明天就会变便宜”；36氪 报前美团高管创业打造“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资。",
+      "links": [
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520243.html"
+        },
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520043.html"
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "tag": "🌐 空间/世界模型动态",
+      "title": "语音直出 3D 模型与仿真控制持续演进（附社区讨论观察）",
+      "summary": "Simon Willison：实测使用 OpenAI Skydive 在 Mac 上语音控制 Bambu Studio，口头描述简单 3D 物体即可自动建模并发送至打印机，称其为最接近“Jarvis”的交互体验。 近期 OpenAI《Animating worlds》（AI 驱动可完整编辑动画）、HuggingFace Blog（Isaac Sim 与 Jetson Orin Nano 上的 Mi",
+      "links": [
+        {
+          "label": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+        },
+        {
+          "label": "OpenAI《Animating worlds》",
+          "url": "https://openai.com/index/animating-worlds"
+        }
+      ]
+    }
+  ],
+  "papers": [],
+  "news": [
+    {
+      "date": "2026-12-31",
+      "category": "spatial",
+      "title": "高德发布具身仿真平台 ABot-Sim 0，蚂蚁灵波完成 60 亿元 A 轮融资，小米与元点机器人加速真机落地",
+      "summary": "量子位 QbitAI：阿里巴巴旗下高德正式发布具身仿真平台 ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超 90%。 虎嗅：12 月 29 日，蚂蚁集团旗下具身智能公司蚂蚁灵波宣布完成 60 亿元 A 轮融资（较 8 月传出的 15 亿元拟募资额扩大四倍），深创投、君联资本、春华资本、中信证券投资等 20 余家机构参投，成今年国内具身智能领域规模最高的融资之一。 量子位 QbitAI：小米于 12 月 30 日发布通用机器人基座模型 Xiaomi-Robotics-2，主打“真实场景开箱即用”；量子位 QbitAI 报乐享科技旗下元点机器人在苏州完成 M1 人形机器人 5000 台量产下线交付，并首次开放消费级人形机器人量产工厂。",
+      "source": "量子位 QbitAI",
+      "links": [
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520106.html"
+        },
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4918636.html?f=rss"
+        },
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520099.html"
+        },
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520116.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "spatial",
+      "title": "硅谷供应链迎国产空间相机，OpenAI 初代机器人负责人转向大模型编程路线",
+      "summary": "量子位 QbitAI：国产空间相机抢先打入硅谷供应链，仅鸡蛋大小即可实现 5 毫米精度与 30 米测距不衰减，有望缓解空间采集与具身数据荒。 量子位 QbitAI：OpenAI 初代机器人负责人“倒戈”发声，认为端到端学习十年不如让大模型替人写代码，“今天慢的，明天就会变快；今天贵的，明天就会变便宜”；36氪 报前美团高管创业打造“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资。",
+      "source": "量子位 QbitAI",
+      "links": [
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520243.html"
+        },
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520043.html"
+        },
+        {
+          "label": "36氪",
+          "url": "https://36kr.com/p/4124254097051912"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "spatial",
+      "title": "语音直出 3D 模型与仿真控制持续演进（附社区讨论观察）",
+      "summary": "Simon Willison：实测使用 OpenAI Skydive 在 Mac 上语音控制 Bambu Studio，口头描述简单 3D 物体即可自动建模并发送至打印机，称其为最接近“Jarvis”的交互体验。 近期 OpenAI《Animating worlds》（AI 驱动可完整编辑动画）、HuggingFace Blog（Isaac Sim 与 Jetson Orin Nano 上的 Microduck 智能体控制）及 HuggingFace Blog（8 GB Jetson 端侧驱动仿真习得技能的真实机械臂）持续受到关注；结合公开搜索引擎索引摘要，小红书创作者与开发者社区近期亦围绕“世界模型物理规律模拟”“空间视频设备拍摄剪辑”及“Coding Agent / 具身智能实践”保持活跃讨论（仅基于公开索引摘要，未绕过登录墙）。",
+      "source": "Simon Willison",
+      "links": [
+        {
+          "label": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+        },
+        {
+          "label": "OpenAI《Animating worlds》",
+          "url": "https://openai.com/index/animating-worlds"
+        },
+        {
+          "label": "HuggingFace Blog",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        },
+        {
+          "label": "HuggingFace Blog",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "agent",
+      "title": "《纽约时报》曝 SpaceX 秘密蒸馏 Claude 训练 Grok 超一年，GPT-6.3 Astra 被疑“降智”",
+      "summary": "NYT Tech / IT之家：《纽约时报》援引 5 名知情人士报道，过去一年多来 SpaceX 工程师与数据标注人员持续对比 Grok 与 Anthropic 模型输出，并启动专项收集完整编程轨迹（原计划 100 万示例、约 5000 亿 Token）训练 Grok 编程模型，被 Anthropic 察觉后切断访问；马斯克在社交平台怒斥其为“地球最垃圾报纸”。 IT之家：开发者对比 12 月 18 日与 30 日相同提示词下 GPT-6.3 Astra 的输出表现，发现多个场景生成效果明显滑坡，质疑模型被暗中“降智”。",
+      "source": "NYT Tech",
+      "links": [
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/050/073.htm"
+        },
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/050/077.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "agent",
+      "title": "Coding Agent 重塑开发范式：微软布道师称“对软件失去兴趣”，DeepSeek 研究员谈“转业”",
+      "summary": "IT之家：曾参与推出 GitHub Copilot 多项功能的微软首席开发者布道师伯克·霍兰德发文《我对软件彻底失去兴趣了》，表示借助 Claude Opus 等工具只需几句提示词即可现场生成一次性软件；Simon Willison 引用 Amos Wenger 感想，称借助编程智能体已从手写代码跨入全新的“自主代理”阶段。 虎嗅：DeepSeek 研究员刘胜与撰文《我不得不把才华埋葬在昨天》，指出 AI 正迅速渗透最核心的算子设计与编写，自己虽不至于失业，但面临必须“转业”的现实冲击。 InfoQ 中文：微软推出 Copilot Fusion，优化智能体编码任务的每轮交互以降低推理成本；InfoQ 中文 与 TechCrunch AI 警示基座模型每次升级都会吞噬一批创业公司路线图。",
+      "source": "IT之家",
+      "links": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/050/078.htm"
+        },
+        {
+          "label": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+        },
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4918638.html?f=rss"
+        },
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "agent",
+      "title": "Anthropic “间谍软件”风波发酵与安全优先表态，阿里发布 Qwen-Audio-4",
+      "summary": "InfoQ 中文 / 量子位 QbitAI：Anthropic 在 Claude 客户端内置设备扫描模块查封账号倒卖并封禁开源工具作者持续引发反弹，AlphaFold2 作者亦质疑 Claude 泄密风险；华尔街见闻 / 3223832 报 Anthropic CEO 阿莫代伊表示本周成功抵御一次网络攻击，2027 年起将把安全列为最高优先事项并呼吁展开安全“逐顶竞赛”。 量子位 QbitAI：阿里于 12 月 30 日发布新一代语音模型 Qwen-Audio-4 系列，语音合成登顶全球第一；InfoQ 中文 / 量子位 QbitAI 报周鸿祎就银企直联遭 AI 攻击指出智能体将成为未来网络攻防主体，360 推出 AI 全自动防御体系。",
+      "source": "InfoQ 中文",
+      "links": [
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520049.html"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3223833"
+        },
+        {
+          "label": "3223832",
+          "url": "https://wallstreetcn.com/livenews/3223832"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "cn",
+      "title": "摩尔线程发布旗舰 GPU S6000 与纯国产晶圆亮相，机构看多光刻机国产化",
+      "summary": "InfoQ 中文 / 量子位 QbitAI：摩尔线程发布旗舰 GPU S6000，实测 DeepSeek 跑出 480 Token/s，万亿参数科学模型已开训；同期“纯国产晶圆”及 10 余款新品发布，开发者突破 100 万；少数派 亦汇总摩尔线程 MTT S180 显卡、2027 年两新政策及腾讯个人 AI 助手“小元”等动态。 华尔街见闻：中信证券研报指出国产光刻机及核心零部件技术持续突破，产业链有望加速迈向规模化商业应用；华尔街见闻 报工信部发布稀土管理条例行政处罚裁量权基准表，细化六类违规罚则。",
+      "source": "InfoQ 中文",
+      "links": [
+        {
+          "label": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article"
+        },
+        {
+          "label": "量子位 QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520127.html"
+        },
+        {
+          "label": "少数派",
+          "url": "https://sspai.com/post/121914"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3223837"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "cn",
+      "title": "监管出手整治外卖补贴大战：美团外卖、淘宝闪购各被罚 200 万元",
+      "summary": "华尔街见闻：外卖补贴“十条”正式落地，禁止长期大额补贴并严禁由商家或骑手承担补贴成本；监管部门约谈主要外卖平台，美团外卖与淘宝闪购分别被处以 200 万元罚款。",
+      "source": "华尔街见闻",
+      "links": [
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3223830"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "cn",
+      "title": "市场与宏观：国家队继续增持，投行看多 2027 年 A 股，港股多只新股暂缓上市",
+      "summary": "华尔街见闻 / 虎嗅：中国国新、中国诚通宣布继续增持中国股票资产，两部门部署加大融资平台退出与存量隐性债务化解力度；华尔街三家大行齐声看多 2027 年沪深 300（市盈率 13.6 倍、政策托底与内部现金流驱动的 AI 开支成三大理由）。 华尔街见闻：12 月 28 日优艾智合机器人、精实测控同日宣布延迟港股上市，2026 年港股累计已有 9 家公司在完成招股后延迟或终止上市。",
+      "source": "华尔街见闻",
+      "links": [
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3223830"
+        },
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4916883.html?f=rss"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3223831"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "cn",
+      "title": "产业与工具动态：小米 SU7 对撞造假博主二审获刑，大众合肥造架构装入南美新车",
+      "summary": "IT之家：小米 SU7 与极氪 007 对撞案二审维持原判，百万粉汽车博主高某因损害商品声誉被判有期徒刑一年八个月、罚金十万元。 虎嗅：大众宣布由合肥研发中心联合中国伙伴开发的整车平台和电子电气架构，将搭载于面向南美、非洲等“全球南方”市场的下一代车型；少数派 推荐全局 Vim/Emacs 光标移动工具 TypingVE。",
+      "source": "IT之家",
+      "links": [
+        {
+          "label": "IT之家",
+          "url": "https://www.ithome.com/1/050/079.htm"
+        },
+        {
+          "label": "虎嗅",
+          "url": "https://www.huxiu.com/article/4918639.html?f=rss"
+        },
+        {
+          "label": "少数派",
+          "url": "https://sspai.com/post/121562"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "tech",
+      "title": "FBI 介入调查谷歌 Gemini AI 代码被盗案，外界追问模型权重安全",
+      "summary": "The Verge AI / Simon Willison / BBC Tech：FBI 已介入调查圣诞节期间黑客窃取谷歌两款前沿 Gemini 模型代码的事件；前 OpenAI 董事 Helen Toner 呼吁谷歌立即澄清模型权重是否被盗。",
+      "source": "The Verge AI",
+      "links": [
+        {
+          "label": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "label": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+        },
+        {
+          "label": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "tech",
+      "title": "英伟达涉 Megaspeed 芯片走私风波深度曝光，Neocloud 算力租赁迎 2027 大考",
+      "summary": "NYT Tech / NYT Tech / BBC Tech：《纽约时报》继续披露新加坡 Megaspeed 高管 Alice Huang 与黄仁勋的往来细节及芯片流向问题，新加坡此前已提起指控。 The Verge AI：分析英伟达重金扶持的 CoreWeave、Crusoe、Lambda、Nebius 等 Neocloud 算力租赁商，指出 2027 年恐面临融资收紧与市场剧烈洗牌；IT之家 报英伟达获批 AI 控制旋转喷嘴专利（US 12,849,534 B1），用于精准“点杀”服务器浸没式液冷热点。",
+      "source": "NYT Tech",
+      "links": [
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
+        },
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+        },
+        {
+          "label": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "tech",
+      "title": "全球科技合规与网安动向：Snap 巨额和解青少年成瘾案，加州法案获准生效，厄瓜多尔政务遭 AI 攻击",
+      "summary": "NYT Tech / BBC World：Snap 同意支付最高 5 亿美元（NYT 报 3.5 亿美元含后续整改）和解美国青少年社交媒体成瘾与安全诉讼，并将上线青少年每日屏幕时长限制。 NYT Tech：联邦法官驳回谷歌、Meta 与 TikTok 阻止加州限制法案生效的动议；The Verge AI / IT之家 报 Meta 首席 AI 官汪滔就闭门录音不当言论道歉，《纽约时报》否认“断章取义”。 NYT World：厄瓜多尔遭遇网络攻击致全国身份证与护照办理服务中断，多方对 AI 驱动的高频攻击浪潮发出警告；TechCrunch AI 提供关闭 Google Docs“Write with Gemini”弹窗的指南，The Verge AI 报谷歌将于 1 月 31 日移除 Pixel 10/11 相机中的 Camera Coach AI 功能。",
+      "source": "NYT Tech",
+      "links": [
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+        },
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NYT Tech",
+          "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
+        },
+        {
+          "label": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "world",
+      "title": "俄乌第二轮 48 小时新年停火生效，停火前基辅等多地电网再遭猛烈空袭",
+      "summary": "BBC World 报道俄乌第二轮 48 小时停火已生效并将持续至 1 月 1 日晚；但停火前数小时，NYT World 称俄军导弹袭击基辅及至少 9 个州，导致大范围断电与供暖中断。",
+      "source": "BBC World",
+      "links": [
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "world",
+      "title": "美军打击古巴持续引发外溢效应：古巴强硬回应，朝鲜称将增配远程导弹",
+      "summary": "BBC World 报道古巴国家主席迪亚斯-卡内尔强硬表态“绝不向帝国屈膝”，NYT World 剖析古巴军队面临燃料短缺与装备老化问题；BBC World 分析万斯与鲁比奥在 2028 大选前景下的政治平衡；NYT World 报朝鲜领导人金正恩称美军袭古巴促使其加速部署更多远程导弹。",
+      "source": "BBC World",
+      "links": [
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
+        },
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "world",
+      "title": "美联储纪要放鹰致美股三连跌、美光八连跌，特朗普仍考虑重启对伊朗军事行动",
+      "summary": "华尔街见闻 报美联储纪要显示几乎全体官员认为仍需加息（两人曾考虑 12 月加息 50 基点），美股三连跌、美光八连跌、美元指数涨破 107、美油五连跌，且美媒爆特朗普仍考虑未来几周恢复对伊朗军事行动；华尔街见闻 提醒日本、韩国股市今日因假期休市。",
+      "source": "华尔街见闻",
+      "links": [
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3223830"
+        },
+        {
+          "label": "华尔街见闻",
+          "url": "https://wallstreetcn.com/livenews/3223836"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "world",
+      "title": "欧洲与中东局势：土耳其撤除俄制导弹求购 F-35，法国大选前景与南加州风暴受瞩",
+      "summary": "NYT World 报土耳其称已清除境内俄制导弹以重启采购美国 F-35 战机；NYT World 剖析若勒庞当选法国总统将对欧洲一体化构成的冲击；BBC World 报开云集团高层就“像奶牛一样挤大客户”言论致歉；BBC World 报南加州再遭冬季风暴并发布洪水预警，新年花车游行面临不确定性。",
+      "source": "NYT World",
+      "links": [
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
+        },
+        {
+          "label": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html"
+        },
+        {
+          "label": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ]
+}
