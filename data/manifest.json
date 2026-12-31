@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31 08:31 HKT",
+  "updated_at": "2026-12-31 09:35 HKT",
   "latest_date": "2026-12-31",
-  "total_papers": 56,
+  "total_papers": 64,
   "total_news": 129,
   "days": [
     {
       "date": "2026-12-31",
-      "papers_count": 0,
+      "papers_count": 8,
       "news_count": 17,
-      "headline": "高德发布具身仿真平台 ABot-Sim 0，蚂蚁灵波完成 60 亿元 A 轮融资，小米与元点机器人加速真机落地"
+      "headline": "WorldBind: WorldBind: Surfel-Anchored Memory for Persistent World Generation"
     },
     {
       "date": "2026-12-30",

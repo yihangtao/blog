@@ -1,6 +1,66 @@
 {
   "date": "2026-12-31",
-  "paper_highlights": [],
+  "paper_highlights": [
+    {
+      "kind": "video",
+      "tag": "📄 精选论文",
+      "title": "WorldBind (Tencent ARC)",
+      "arxiv_id": "2612.47186",
+      "summary": "核心突破：针对视频世界模型中显式 3D 记忆易受深度噪声干扰（误分裂/误合并/原地覆写）与图像检索记忆缺少 3D 表面对齐导致闭环漂移的问题，提出混合面元锚定记忆（Surfel-Anchored Memory）。 亮点：不强依赖度量空间 3D 对齐，而是先在 2D 空间跟踪表面对应关系，仅在多视角射线一致时更新 3D Surfel 几何，并将外观锚定至早期可信关键帧；生成新视角时利用 Surfel 深度对可信关键帧反向重投影生成几何对齐条件视图，在多轮回访与长程漫游中显著抑制漂移并保持紧凑记忆开销。",
+      "links": [
+        {
+          "label": "arXiv:2612.47186",
+          "url": "https://arxiv.org/abs/2612.47186"
+        },
+        {
+          "label": "Website",
+          "url": "https://jarrentwu1031.github.io/WorldBind"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/TencentARC/WorldBind"
+        }
+      ]
+    },
+    {
+      "kind": "recon",
+      "tag": "📄 精选论文",
+      "title": "GenFusion360",
+      "arxiv_id": "2612.47188",
+      "summary": "核心突破：提出基于“演化全景记忆（Evolving Panoramic Memory）”的可探索 3D 场景生成与渐进式修订框架，用一组不同相机中心的紧凑全景图持续维护场景外观与几何覆盖。 亮点：从无位姿透视图出发，前馈重建模型先生成初始场景并渲染引导信号，驱动扩散模型联合生成多中心全景图；随着探索推进或新采集/编辑图像介入，扩散模型联合修订相关全景图并增补新节点，最终再由同一前馈模型单次转化为可漫游 3DGS 场景，兼顾广视角视差、跨轮一致与观测纠偏。",
+      "links": [
+        {
+          "label": "arXiv:2612.47188",
+          "url": "https://arxiv.org/abs/2612.47188"
+        },
+        {
+          "label": "Website",
+          "url": "https://sibo2rr.github.io/GenFusion360/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Inception3D/GenFusion360"
+        }
+      ]
+    },
+    {
+      "kind": "agent",
+      "tag": "📄 精选论文",
+      "title": "VividWorld",
+      "arxiv_id": "2612.46643",
+      "summary": "核心突破：针对纯视频世界模型长程漫游易遗忘的局限，构建由多智能体协作驱动的可自由探索动态显式 3D 世界生成管线。 亮点：由 Planner Agent 调研主题并制定全局场景与可通行区域规范，再依据可达视角的资产可见性按需分配建模精细度；Builder Agent 协同建模与驱动动画，Reviewer Agent 从可通行空间采样渲染视角、漫游轨迹与动态片段进行闭环审校，Supervisor Agent 统筹返修，最终交付可自由探索、编辑与扩展的动态 3D 世界。",
+      "links": [
+        {
+          "label": "arXiv:2612.46643",
+          "url": "https://arxiv.org/abs/2612.46643"
+        },
+        {
+          "label": "Website",
+          "url": "https://zylinh.github.io/VividWorld/"
+        }
+      ]
+    }
+  ],
   "news_highlights": [
     {
       "kind": "news",
@@ -51,7 +111,104 @@
       ]
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "date": "2026-12-31",
+      "route": "Spatial Video Generation",
+      "subroute": "Spatial Memory & Persistent World Models",
+      "method": "WorldBind",
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "arxiv_id": "2612.47186",
+      "venue": "",
+      "website": "",
+      "code": "https://github.com/TencentARC/WorldBind",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-31",
+      "route": "Spatial Video Generation",
+      "subroute": "Geometry & Camera-Controlled Video Generation",
+      "method": "CompWorld",
+      "title": "CompWorld: Compositional Action Control for Video World Models",
+      "arxiv_id": "2612.46951",
+      "venue": "ICLR 2027",
+      "website": "",
+      "code": "",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-31",
+      "route": "Spatial Video Generation",
+      "subroute": "Sparse-View, 360° & 4D Video Rerendering",
+      "method": "PanoExchange",
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "arxiv_id": "2612.47118",
+      "venue": "",
+      "website": "",
+      "code": "https://github.com/sunboy0617/PanoExchange",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-31",
+      "route": "Generative 3D / 4D Reconstruction",
+      "subroute": "Multi-View & Video-Prior 3D / 4D Reconstruction",
+      "method": "GenFusion360",
+      "title": "Imagine a World with an Evolving Panoramic Memory",
+      "arxiv_id": "2612.47188",
+      "venue": "",
+      "website": "",
+      "code": "https://github.com/Inception3D/GenFusion360",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-31",
+      "route": "Generative 3D / 4D Reconstruction",
+      "subroute": "Multi-View & Video-Prior 3D / 4D Reconstruction",
+      "method": "OmniNWM-fast",
+      "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+      "arxiv_id": "2612.46525",
+      "venue": "",
+      "website": "https://omninwm-fast.pages.dev/",
+      "code": "https://github.com/Ma-Zhuang/OmniNWM/tree/fast",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-31",
+      "route": "Agentic World Generation",
+      "subroute": "Agentic Video & Tool-Augmented World Models",
+      "method": "GWM-Elysium-v1",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "arxiv_id": "2612.45408",
+      "venue": "",
+      "website": "",
+      "code": "",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-31",
+      "route": "Agentic World Generation",
+      "subroute": "Agentic 3D Scene Synthesis & Editing",
+      "method": "VividWorld",
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "arxiv_id": "2612.46643",
+      "venue": "",
+      "website": "",
+      "code": "https://zylinh.github.io/VividWorld/",
+      "takeaway": ""
+    },
+    {
+      "date": "2026-12-31",
+      "route": "Benchmarks & Datasets",
+      "subroute": "Public Benchmarks",
+      "method": "Open-World Video World Models",
+      "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
+      "arxiv_id": "2612.45474",
+      "venue": "",
+      "website": "",
+      "code": "https://github.com/AmolHarsh/open-world-wm",
+      "takeaway": ""
+    }
+  ],
   "news": [
     {
       "date": "2026-12-31",
