@@ -1,6 +1,37 @@
 {
   "date": "2027-01-01",
-  "paper_highlights": [],
+  "paper_highlights": [
+    {
+      "kind": "video",
+      "tag": "📄 精选论文",
+      "title": "CamDoctor",
+      "arxiv_id": "2612.48447",
+      "summary": "核心突破：针对相机可控视频生成模型普遍存在的三大失效模式——相机跟踪不足（Camera Under-Following, UF）、背景几何漂移（Background Geometry Drift, BG）与主体坍塌（Subject Collapse, SC），提出免训练、即插即用的闭环诊断与修复框架 CamDoctor，并配套发布包含 960 组“提示词-相机轨迹”对的结构化评测基准 CamFailBench（120 个均衡跨 5 类场景的提示词 × 8 种相机轨迹设置）。 亮点：首先对生成视频执行共享的主体与背景",
+      "links": [
+        {
+          "label": "arXiv:2612.48447",
+          "url": "https://arxiv.org/abs/2612.48447"
+        }
+      ]
+    },
+    {
+      "kind": "recon",
+      "tag": "📄 精选论文",
+      "title": "CodeDrive",
+      "arxiv_id": "2612.48247",
+      "summary": "核心突破：针对现有自动驾驶生成式世界模型缺乏可直接编辑的 3D 世界状态、视角变化时空间关系易失真以及传统 3D 仿真器搭建高逼真道路场景成本高昂的痛点，提出将显式 3D 世界表征与像素渲染解耦的可编辑代码世界模型。 亮点：以可执行场景代码描述物体位置、形状与运动轨迹，由多模态大语言模型（MLLM）从真实驾驶日志中提取语义观测，并利用跨视角投影误差筛选需进一步检查的视角以迭代精修 3D 布局；通过直接修改场景代码构建不同物体布局、运动轨迹或相机视角的反事实世界状态，作为结构条件引导生成式渲染器合成空间与干预一致的逼",
+      "links": [
+        {
+          "label": "arXiv:2612.48247",
+          "url": "https://arxiv.org/abs/2612.48247"
+        },
+        {
+          "label": "Website",
+          "url": "https://wzm206.github.io/CodeDrive"
+        }
+      ]
+    }
+  ],
   "news_highlights": [
     {
       "kind": "news",
@@ -51,7 +82,32 @@
       ]
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "date": "2027-01-01",
+      "route": "Spatial Video Generation",
+      "subroute": "Geometry & Camera-Controlled Video Generation",
+      "method": "CamDoctor",
+      "title": "CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation",
+      "arxiv_id": "2612.48447",
+      "venue": "",
+      "website": "",
+      "code": "",
+      "takeaway": ""
+    },
+    {
+      "date": "2027-01-01",
+      "route": "Agentic World Generation",
+      "subroute": "Code-to-Video & Programmatic World Models",
+      "method": "CodeDrive",
+      "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+      "arxiv_id": "2612.48247",
+      "venue": "",
+      "website": "",
+      "code": "https://wzm206.github.io/CodeDrive",
+      "takeaway": ""
+    }
+  ],
   "news": [
     {
       "date": "2027-01-01",

@@ -1,5 +1,31 @@
 [
   {
+    "kind": "paper",
+    "date": "2027-01-01",
+    "route": "Spatial Video Generation",
+    "subroute": "Geometry & Camera-Controlled Video Generation",
+    "method": "CamDoctor",
+    "title": "CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation",
+    "arxiv_id": "2612.48447",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2027-01-01",
+    "route": "Agentic World Generation",
+    "subroute": "Code-to-Video & Programmatic World Models",
+    "method": "CodeDrive",
+    "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+    "arxiv_id": "2612.48247",
+    "venue": "",
+    "website": "",
+    "code": "https://wzm206.github.io/CodeDrive",
+    "takeaway": ""
+  },
+  {
     "kind": "news",
     "date": "2027-01-01",
     "category": "spatial",

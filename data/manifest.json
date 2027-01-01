@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01 08:31 HKT",
+  "updated_at": "2027-01-01 09:33 HKT",
   "latest_date": "2027-01-01",
-  "total_papers": 64,
+  "total_papers": 66,
   "total_news": 149,
   "days": [
     {
       "date": "2027-01-01",
-      "papers_count": 0,
+      "papers_count": 2,
       "news_count": 20,
-      "headline": "新具身模型实现 200+ 任务零样本泛化，Sand.ai 视频生成模型 MAGI-2 迎 Day 0 本地部署支持"
+      "headline": "CamDoctor: CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation"
     },
     {
       "date": "2026-12-31",
