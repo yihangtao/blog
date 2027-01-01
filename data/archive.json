@@ -1,5 +1,477 @@
 [
   {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "spatial",
+    "title": "新具身模型实现 200+ 任务零样本泛化，Sand.ai 视频生成模型 MAGI-2 迎 Day 0 本地部署支持",
+    "summary": "量子位 QbitAI：最新具身模型实现 200+ 任务零样本泛化，并以 89 倍效率优势直面 GPT-Ada，推动具身智能策略学习向跨任务通用化迈进。 量子位 QbitAI：威云创达宣布 Day 0 支持 Sand.ai 新一代视频生成模型 MAGI-2 的本地部署，加快前沿 AI 视频创作技术在生产环境的落地。 虎嗅：深度评论《别再做时间的朋友了，AI时代“空间”才是你致富的朋友》探讨 AI 压缩时间成本后“空间”维度在商业与技术竞争中的价值重估。",
+    "source": "量子位 QbitAI",
+    "links": [
+      {
+        "label": "量子位 QbitAI",
+        "url": "https://www.qbitai.com/2026/12/520277.html"
+      },
+      {
+        "label": "量子位 QbitAI",
+        "url": "https://www.qbitai.com/2026/12/520260.html"
+      },
+      {
+        "label": "虎嗅",
+        "url": "https://www.huxiu.com/article/4918991.html?f=rss"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "spatial",
+    "title": "高德 ABot-Sim 0、小米通用机器人基座模型与国产空间相机持续构筑物理仿真数据底座",
+    "summary": "量子位 QbitAI：阿里巴巴旗下高德发布具身仿真平台 ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超 90%。 量子位 QbitAI / 量子位 QbitAI：小米发布面向真实场景的通用机器人基座模型 Xiaomi-Robotics-2；乐享科技旗下元点机器人完成 M1 人形机器人 5000 台量产下线交付并开放量产工厂。 量子位 QbitAI：仅鸡蛋大小、具备 5 毫米精度且 30 米测距不衰减的国产空间相机抢先打入硅谷供应链，有望缓解具身与空间采集的数据荒。",
+    "source": "量子位 QbitAI",
+    "links": [
+      {
+        "label": "量子位 QbitAI",
+        "url": "https://www.qbitai.com/2026/12/520106.html"
+      },
+      {
+        "label": "量子位 QbitAI",
+        "url": "https://www.qbitai.com/2026/12/520099.html"
+      },
+      {
+        "label": "量子位 QbitAI",
+        "url": "https://www.qbitai.com/2026/12/520116.html"
+      },
+      {
+        "label": "量子位 QbitAI",
+        "url": "https://www.qbitai.com/2026/12/520243.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "spatial",
+    "title": "语音直出 3D 建模、可编辑动画与仿真控制（附公开社区观察）",
+    "summary": "Simon Willison：实测使用 OpenAI Skydive 在 Mac 上语音控制 Bambu Studio，通过口述直接生成简单 3D 物体模型并发送打印。 OpenAI News / HuggingFace Blog：OpenAI 展示面向艺术家的 AI 可完全编辑动画工作流《Animating worlds》；NVIDIA 与 Hugging Face 分享在 Isaac Sim 与 Jetson Orin Nano 上实现 Microduck 具身智能体控制。 结合公开网络索引摘要（未绕过任何平台登录墙）：创作者与技术社区在 2026 至 2027 年交界围绕世界模型物理推演、空间视频 3D 一致性工作流及 AI Agent 自动化内容生产持续讨论，但针对小红书站内单条动态的布尔站内检索受限，本简报仅做趋势归纳而不臆造未核验站内链接。",
+    "source": "Simon Willison",
+    "links": [
+      {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+      },
+      {
+        "label": "OpenAI News",
+        "url": "https://openai.com/index/animating-worlds"
+      },
+      {
+        "label": "HuggingFace Blog",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "agent",
+    "title": "SpaceXSI 跨年发布 Grok 5 测试版，首次回复提速 60% 并主攻编程工程；River-1-Base 同步亮相",
+    "summary": "IT之家 / Simon Willison：2027 年 1 月 1 日凌晨，SpaceX Super Intelligence（原 SpaceXSI）推出 Grok 5 测试版，面向月费 200 美元的 Ultra 订阅用户及受邀测试者开放，Grok Bot 首次回复速度提升约 60%，主攻编程与工程领域并结合自家火箭制导场景验证、还复刻了曼哈顿环境；同期另有实验室发布 River-1-Base。 36氪 / NYT Tech：围绕《纽约时报》披露 SpaceX 工程师秘密对比与采集 Anthropic 模型输出训练 Grok 并被封号的报道，马斯克回应称系己方先停止相关做法。",
+    "source": "IT之家",
+    "links": [
+      {
+        "label": "IT之家",
+        "url": "https://www.ithome.com/1/050/682.htm"
+      },
+      {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+      },
+      {
+        "label": "36氪",
+        "url": "https://36kr.com/p/4135426735236611"
+      },
+      {
+        "label": "NYT Tech",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "agent",
+    "title": "Anthropic 岁末口碑承压：设备扫描模块争议、Opus 5.6 拒嘲讽事件与 Hacker News 热议",
+    "summary": "Hacker News / Hacker News (X) / Simon Willison：HN 社区聚焦讨论 Anthropic 近期一系列引发争议的决策，包括研究人员不当言论、以及网友实测 Opus 5.6 拒绝参与关于 Anthropic 或 Dario Amodei 的玩笑；Anthropic 研究员 Sholto Douglas 亦坦言 5.6 虽极其聪明但对规则和护栏过于敏感，限制了内部生产力。 36氪 / The Verge AI / InfoQ 中文：Anthropic 在舆论反弹下移除 Claude 桌面端静默扫描设备的“Umber Finch”模块，InfoQ 评论指 Amodei 年终声明未平息开发者对合规与体验的担忧。",
+    "source": "Hacker News",
+    "links": [
+      {
+        "label": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51140488"
+      },
+      {
+        "label": "Hacker News (X)",
+        "url": "https://twitter.com/thdxr/status/2138493207973376212"
+      },
+      {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+      },
+      {
+        "label": "36氪",
+        "url": "https://36kr.com/p/4135573089691395"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "agent",
+    "title": "Coding Agent 的理想与现实碰撞：祖传代码维护遇阻、无人软件工厂“烧掉十万美元却搞砸”",
+    "summary": "InfoQ 中文 / InfoQ 中文：Claude Code 创始人用 AI 攻坚遗留祖传代码维护遭遇现实阻碍，而其“软件奇点已至、AI 自我迭代加速”的论断亦引发“是否真能左脚踩右脚起飞”的行业争论。 InfoQ 中文：Jira 创始人亲测全自动“无人软件工厂”，揭示在缺乏严格工程约束下烧掉十万美元 Token 却全盘失控的教训；Simon Willison 亦推荐 Armin Ronacher 的智能体工程年终反思。 InfoQ 中文 / InfoQ 中文 / InfoQ 中文：微软向 10 亿用户推送一款用 Claude 一周“vibe coding”构建的 Win11 内置应用；OpenAI 华人研究员展示 Coding Agent 跨界攻克灵巧手转笔控制；Tiiny 公开 4B 编程 Agent 完整训练流水线。",
+    "source": "InfoQ 中文",
+    "links": [
+      {
+        "label": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article"
+      },
+      {
+        "label": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article"
+      },
+      {
+        "label": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article"
+      },
+      {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "agent",
+    "title": "Agent 基础设施、产品洗牌与落地警示",
+    "summary": "HuggingFace Blog / InfoQ 中文：Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan，连接智能体与全球开放数据；龙蜥社区探讨让 Agent 深入操作系统内核与运行时的两条关键路径。 36氪 / TechCrunch AI / IT之家：盘点 2026 年大厂明星智能体与创业项目的集中退场；微软 Office 负责人 Sumit Chauhan 坦承 Excel Copilot 上线初期“并不出色”，第三方测试曾出现高达 22.7 万美元的计算错误。",
+    "source": "HuggingFace Blog",
+    "links": [
+      {
+        "label": "HuggingFace Blog",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery"
+      },
+      {
+        "label": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article"
+      },
+      {
+        "label": "36氪",
+        "url": "https://36kr.com/p/4136016843056647"
+      },
+      {
+        "label": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "cn",
+    "title": "法院正式宣告恒大地产破产；雷军公布 2026 年小米汽车全年交付超 43 万台",
+    "summary": "华尔街见闻：广州市中级人民法院于 2026 年 12 月 31 日裁定宣告恒大地产集团有限公司破产，因其不能清偿到期债务、资不抵债且无人提出重整或和解申请。 华尔街见闻：小米董事长兼 CEO 雷军宣布，2026 年小米汽车全年交付量超过 43 万台。 华尔街见闻：央行副行长、国家外汇管理局局长朱鹤新刊文强调，2027 年继续深化构建“更加便利、更加开放、更加安全、更加智慧”的外汇管理体制机制。",
+    "source": "华尔街见闻",
+    "links": [
+      {
+        "label": "华尔街见闻",
+        "url": "https://wallstreetcn.com/livenews/3224556"
+      },
+      {
+        "label": "华尔街见闻",
+        "url": "https://wallstreetcn.com/livenews/3224557"
+      },
+      {
+        "label": "华尔街见闻",
+        "url": "https://wallstreetcn.com/livenews/3224558"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "cn",
+    "title": "国内 AI 生态盘点：混元内部热议、文心存在感之问、田渊栋年终感悟与多模态降本",
+    "summary": "虎嗅：剖析腾讯 2027 年 AI “大航海时代”转型期内部业务与混元团队磨合争议；36氪 复盘百度文心在激烈大模型竞争中的生态处境。 36氪 / 36氪：田渊栋发表年终总结分享创业、自我改进（RSI）、AI 与数学研究感悟；DeepSeek 研究员面对算子与研发自动化冲击分享职业转型思考。 36氪 / 36氪：国产图像/动画生成模型以 0.08 元/图成本杀入全球第二并支持百轮连续编辑不崩；36氪汇总全球科技领袖对 2027 年 AI 的十大预测。",
+    "source": "虎嗅",
+    "links": [
+      {
+        "label": "虎嗅",
+        "url": "https://www.huxiu.com/article/4918993.html?f=rss"
+      },
+      {
+        "label": "36氪",
+        "url": "https://36kr.com/p/4135732433315591"
+      },
+      {
+        "label": "36氪",
+        "url": "https://36kr.com/p/4135540196861441"
+      },
+      {
+        "label": "36氪",
+        "url": "https://36kr.com/p/4135446539626243"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "cn",
+    "title": "中国硬件与终端消费品牌动向：玖治科技 RingConn 成全球第二大智能戒指品牌",
+    "summary": "虎嗅：Omdia 数据显示 2026 年上半年中国企业玖治科技旗下 RingConn 全球智能戒指出货量份额达 14%，超越三星跃居全球第二（仅次于 Oura 的 77%）。 虎嗅：山鹰国际股价连续 20 个交易日低于 1 元触及强制退市，报收 0.34 元/股但仍处 1.18 元部分要约收购申报期引发博弈。",
+    "source": "虎嗅",
+    "links": [
+      {
+        "label": "虎嗅",
+        "url": "https://www.huxiu.com/article/4918969.html?f=rss"
+      },
+      {
+        "label": "虎嗅",
+        "url": "https://www.huxiu.com/article/4918992.html?f=rss"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "cn",
+    "title": "消费数码与实用资讯：微信 iOS 测试同步 iCloud，阿里推 Qwen 新语音模型",
+    "summary": "IT之家：IT早报 0101 汇总腾讯客服回应微信暂无付费云存储功能、iOS 版正小范围测试聊天记录同步个人 iCloud，华为 Mate 90 全系开启限时优惠，原“死了么”App 获近千万融资。 少数派 / 量子位 QbitAI / 少数派：阿里推出新一代语音模型 Qwen-Audio-4（语音合成登顶全球第一），deepin 27 正式版发布；少数派发布《新玩意 258》与《告别 2026》年度数字生活回顾（sspai.com/post/121840）。",
+    "source": "IT之家",
+    "links": [
+      {
+        "label": "IT之家",
+        "url": "https://www.ithome.com/1/050/679.htm"
+      },
+      {
+        "label": "少数派",
+        "url": "https://sspai.com/post/121983"
+      },
+      {
+        "label": "量子位 QbitAI",
+        "url": "https://www.qbitai.com/2026/12/520085.html"
+      },
+      {
+        "label": "少数派",
+        "url": "https://sspai.com/post/122084"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "tech",
+    "title": "年底多国政务与终端拉响网络安全警报：美五州受攻击、法国证件局暂停服务、3.5 亿 iPhone 面临威胁",
+    "summary": "IT之家 / IT之家：过去一个月美国已有五个州因网络攻击宣布进入紧急状态（弗吉尼亚州于 12 月 31 日最新宣布，黑客借助 AI 扩大攻势）；法国国家安全证件局（France Titres – ANTS）官网亦遭入侵，护照与驾照办理服务全面暂停。 IT之家：iVerify 与 Report URI 警告黑客正加紧改进名为 d0wnp0ur 的漏洞利用工具包，串联近期两个漏洞窃取流量并绕过密码与密钥验证，全球约 3.5 亿部 iPhone 恐受影响。 Hacker News (Plaud) / BBC Tech：AI 硬件厂商 Plaud 发布网络安全事件通告；澳洲零售巨头 Woolworths 披露此前网络攻击造成高达 6.47 亿美元损失。",
+    "source": "IT之家",
+    "links": [
+      {
+        "label": "IT之家",
+        "url": "https://www.ithome.com/1/050/680.htm"
+      },
+      {
+        "label": "IT之家",
+        "url": "https://www.ithome.com/1/050/677.htm"
+      },
+      {
+        "label": "IT之家",
+        "url": "https://www.ithome.com/1/050/674.htm"
+      },
+      {
+        "label": "Hacker News (Plaud)",
+        "url": "https://security.plaud.ai/notice"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "tech",
+    "title": "Gemini 代码失窃案由 FBI 介入调查，AI 算力电力博弈与科研论文 AI 审计引热议",
+    "summary": "The Verge AI / Simon Willison：FBI 介入调查谷歌两款 Gemini 模型代码在圣诞期间被盗事件，前 OpenAI 董事 Helen Toner 呼吁谷歌明确说明模型权重是否未遭泄露。 The Verge AI：深度调查 2026 年 AI 数据中心狂飙对美国地方电网与燃气电厂规划的巨额冲击（如 Meta 路易斯安那 270 亿美元项目）。 TechCrunch AI / Science (via HN)：AI 开始推导出连数学专家都感到奇特的新数学思路；《Science》报道用 AI 工具大规模审计科研论文引发“无心之失还是学术造假”的伦理争议。",
+    "source": "The Verge AI",
+    "links": [
+      {
+        "label": "The Verge AI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      },
+      {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+      },
+      {
+        "label": "The Verge AI",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      },
+      {
+        "label": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "tech",
+    "title": "芯片硬件、终端与版权动态：AMD RDNA 5 样卡现身、游戏 AI 配音谈崩、Linux 内核编译为 Wasm",
+    "summary": "IT之家 / IT之家 / IT之家：AMD 代号 AlphaTrion2 的 RDNA 5 工程样卡被曝测试 44/48/64 CU 规格并锁定 1GHz 伪装现款显卡；三星 Galaxy Z Fold9 拟时隔 3 年复活 S Pen；苹果将最后一代 2019 款 15 英寸 MacBook Pro 列入“停产产品”名单。 IT之家 / Simon Willison：因 AI 训练条款分歧，微软旗下《神鬼寓言》重启版取消法语、卡斯蒂利亚西语与意大利语配音；Pooya Parsa 推出将真实 Linux 内核编译至 WebAssembly 的开源项目 unkernel。",
+    "source": "IT之家",
+    "links": [
+      {
+        "label": "IT之家",
+        "url": "https://www.ithome.com/1/050/673.htm"
+      },
+      {
+        "label": "IT之家",
+        "url": "https://www.ithome.com/1/050/678.htm"
+      },
+      {
+        "label": "IT之家",
+        "url": "https://www.ithome.com/1/050/676.htm"
+      },
+      {
+        "label": "IT之家",
+        "url": "https://www.ithome.com/1/050/675.htm"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "world",
+    "title": "特朗普政府加码贸易壁垒：上调对加拿大汽车关税并签署法案禁止中国汽车进入美国市场",
+    "summary": "BBC World 与 华尔街见闻 报道特朗普升级对加汽车关税，加拿大总理卡尼批评此举基于错误事实且将损害北美汽车业并表示将采取适当反制；同日 BBC World 报道特朗普签署法案禁止中国汽车进入美国市场。",
+    "source": "BBC World",
+    "links": [
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "华尔街见闻",
+        "url": "https://wallstreetcn.com/livenews/3224550"
+      },
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "world",
+    "title": "伊朗警告“已上膛待命”应对美方再打击评估，中东战局秘密内幕披露",
+    "summary": "BBC World 与 NYT World 报道在美媒传出特朗普权衡对伊发动新一轮重大军事打击后，国际油价跳涨逾 6%，伊朗外长阿拉格齐警告已做好战争准备；NYT World 揭秘美以早期空袭致哈梅内伊及高层身亡后伊朗启动“110号计划”的内情。",
+    "source": "BBC World",
+    "links": [
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "NYT World",
+        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+      },
+      {
+        "label": "NYT World",
+        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "world",
+    "title": "古巴局势持续紧张，美方称正撤离滞留美国公民",
+    "summary": "BBC World、BBC World 视频 与 NYT World 报道在美军空袭哈瓦那设施后，古巴高层誓言抵抗拒不交权，特朗普称正协助滞留古巴的美国公民撤离。",
+    "source": "BBC World",
+    "links": [
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "BBC World 视频",
+        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "NYT World",
+        "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "world",
+    "title": "俄乌新年 48 小时停火大致维持并继续换俘，乌军全年最大反攻细节披露",
+    "summary": "BBC World 报道尽管双方互指违约，48 小时新年停火总体维持且俄乌再度交换战俘；NYT World 复盘乌军年度最大规模反攻“鲸鱼行动”。",
+    "source": "BBC World",
+    "links": [
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "NYT World",
+        "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "world",
+    "title": "亚洲与全球财经/社会要闻：韩国 12 月出口同比暴增 103.3%，希腊未成年人社媒禁令生效",
+    "summary": "华尔街见闻 报韩国 12 月出口同比增 103.3%（预期 89%）、进口增 39%；华尔街见闻 汇总 2026 年美股标普成分股莫德纳涨约 765% 领跑而耐克连跌五年；华尔街见闻 报希腊 15 岁以下人群社媒禁令于 2027 年 1 月 1 日正式生效。",
+    "source": "华尔街见闻",
+    "links": [
+      {
+        "label": "华尔街见闻",
+        "url": "https://wallstreetcn.com/livenews/3224555"
+      },
+      {
+        "label": "华尔街见闻",
+        "url": "https://wallstreetcn.com/livenews/3224549"
+      },
+      {
+        "label": "华尔街见闻",
+        "url": "https://wallstreetcn.com/livenews/3224551"
+      }
+    ]
+  },
+  {
+    "kind": "news",
+    "date": "2027-01-01",
+    "category": "world",
+    "title": "突发事件与政局：克什米尔雪崩与土耳其巴士坠坡事故致重大伤亡，以色列现“搬家僵局”",
+    "summary": "BBC World 报克什米尔偏远村落遭雪崩掩埋致至少 31 人死亡、数十人失踪；BBC World 与 NYT World 报土耳其冰雪路面观光巴士坠坡致 23 死 25 伤；NYT World 报内塔尼亚胡拒搬离总理官邸令继任者艾森科特被迫暂住酒店。",
+    "source": "BBC World",
+    "links": [
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "NYT World",
+        "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+      }
+    ]
+  },
+  {
     "kind": "paper",
     "date": "2026-12-31",
     "route": "Spatial Video Generation",
