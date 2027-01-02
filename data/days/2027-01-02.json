@@ -1,6 +1,62 @@
 {
   "date": "2027-01-02",
-  "paper_highlights": [],
+  "paper_highlights": [
+    {
+      "kind": "recon",
+      "tag": "📄 精选论文",
+      "title": "WorldRW (UIUC & Google)",
+      "arxiv_id": "2612.51197",
+      "summary": "核心突破：针对视频世界模型长程漫游时隐式记忆缺少显式几何、或逐帧累计缓存导致早期误差无法纠正的痛点，提出将可微分、可修订的在线 3D 高斯（3DGS）场景直接作为可读可写空间记忆的视频世界模型。 亮点：前馈场景更新器（Updater）在写入每个新生成视频片段的同时修订重叠的历史区域；闭环训练的视频生成器（Generator）读取当前 3DGS 场景渲染条件并在生成过程中修复局部伪影，使记忆本身也成为随时可交互探索的 3D 输出。四步蒸馏版本可在 7 fps 下保持长程一致性，在 DL3DV、RealEstate10",
+      "links": [
+        {
+          "label": "arXiv:2612.51197",
+          "url": "https://arxiv.org/abs/2612.51197"
+        },
+        {
+          "label": "Website",
+          "url": "https://worldrw.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Dongjiahua/worldrw"
+        }
+      ]
+    },
+    {
+      "kind": "recon",
+      "tag": "📄 精选论文",
+      "title": "TwinRecon (CUHKSZ & VAST & SLAI, SIGGRAPH Asia 2026)",
+      "arxiv_id": "2612.50274",
+      "summary": "核心突破：针对无位姿稀疏视角 3D 生成重建中“前馈 2D-3D 对应与 3D 扩散解耦”导致坐标系不一致与多阶段对齐脆弱的问题，提出耦合规范 3D 形状（VecSet）与像素对齐点图（Pointmaps）的双分支联合扩散框架。 亮点：通过共享自注意力与模态特定条件注入的双分支 DiT 在同一规范空间内协同去噪，点图将生成几何锚定到局部像素证据，全局 3D 形状先验则保障遮挡区完整性与跨视角一致性，从而直接经 PnP 鲁棒恢复相机位姿。模型在 OmniObject3D 与 Dora-bench 上取得 SOTA，并",
+      "links": [
+        {
+          "label": "arXiv:2612.50274",
+          "url": "https://arxiv.org/abs/2612.50274"
+        },
+        {
+          "label": "Website",
+          "url": "https://jinjianzhao.github.io/TwinRecon/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/VAST-AI-Research/TwinRecon"
+        }
+      ]
+    },
+    {
+      "kind": "video",
+      "tag": "📄 精选论文",
+      "title": "E3G (BUPT & InSpatio & ZJU)",
+      "arxiv_id": "2612.50051",
+      "summary": "核心突破：针对全视角场景生成中稠密全景视频计算开销大、且等距柱状投影（ERP）在极区过度采样导致前向有效像素分辨率偏低的问题，提出基于圆柱等面积投影（CEA）的稀疏多视角全景联合去噪框架。 亮点：结合粗 3D 缓存渲染引导与球面几何感知旋转位置编码（CEA-RoPE），无需生成中间过渡帧即可在目标相机位姿处联合完成跨视角一致的高清全景合成，再经少步策略蒸馏（5 步推理约 1.5 分钟）大幅加速。在 Replica、UnrealZoo 与 AirSim 室内外轨迹评测中兼具更高视觉保真度与位姿一致性。",
+      "links": [
+        {
+          "label": "arXiv:2612.50051",
+          "url": "https://arxiv.org/abs/2612.50051"
+        }
+      ]
+    }
+  ],
   "news_highlights": [
     {
       "kind": "news",
@@ -51,7 +107,56 @@
       ]
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "date": "2027-01-02",
+      "route": "Spatial Video Generation",
+      "subroute": "Spatial Memory & Persistent World Models",
+      "method": "WorldRW",
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "arxiv_id": "2612.51197",
+      "venue": "",
+      "website": "",
+      "code": "https://github.com/Dongjiahua/worldrw",
+      "takeaway": ""
+    },
+    {
+      "date": "2027-01-02",
+      "route": "Spatial Video Generation",
+      "subroute": "Sparse-View, 360° & 4D Video Rerendering",
+      "method": "E3G",
+      "title": "E3G: Efficient 3D Scene Generation via Consistent Equal-Area Panoramic Synthesis",
+      "arxiv_id": "2612.50051",
+      "venue": "",
+      "website": "",
+      "code": "",
+      "takeaway": ""
+    },
+    {
+      "date": "2027-01-02",
+      "route": "Generative 3D / 4D Reconstruction",
+      "subroute": "Native & Feed-Forward World Reconstruction",
+      "method": "TwinRecon",
+      "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
+      "arxiv_id": "2612.50274",
+      "venue": "SIGGRAPH Asia 2026",
+      "website": "",
+      "code": "https://github.com/VAST-AI-Research/TwinRecon",
+      "takeaway": ""
+    },
+    {
+      "date": "2027-01-02",
+      "route": "Generative 3D / 4D Reconstruction",
+      "subroute": "Generative Refinement of 3D Renderings",
+      "method": "STGSD",
+      "title": "STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis",
+      "arxiv_id": "2612.50024",
+      "venue": "",
+      "website": "",
+      "code": "",
+      "takeaway": ""
+    }
+  ],
   "news": [
     {
       "date": "2027-01-02",

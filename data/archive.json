@@ -1,5 +1,57 @@
 [
   {
+    "kind": "paper",
+    "date": "2027-01-02",
+    "route": "Spatial Video Generation",
+    "subroute": "Spatial Memory & Persistent World Models",
+    "method": "WorldRW",
+    "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+    "arxiv_id": "2612.51197",
+    "venue": "",
+    "website": "",
+    "code": "https://github.com/Dongjiahua/worldrw",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2027-01-02",
+    "route": "Spatial Video Generation",
+    "subroute": "Sparse-View, 360° & 4D Video Rerendering",
+    "method": "E3G",
+    "title": "E3G: Efficient 3D Scene Generation via Consistent Equal-Area Panoramic Synthesis",
+    "arxiv_id": "2612.50051",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2027-01-02",
+    "route": "Generative 3D / 4D Reconstruction",
+    "subroute": "Native & Feed-Forward World Reconstruction",
+    "method": "TwinRecon",
+    "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
+    "arxiv_id": "2612.50274",
+    "venue": "SIGGRAPH Asia 2026",
+    "website": "",
+    "code": "https://github.com/VAST-AI-Research/TwinRecon",
+    "takeaway": ""
+  },
+  {
+    "kind": "paper",
+    "date": "2027-01-02",
+    "route": "Generative 3D / 4D Reconstruction",
+    "subroute": "Generative Refinement of 3D Renderings",
+    "method": "STGSD",
+    "title": "STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis",
+    "arxiv_id": "2612.50024",
+    "venue": "",
+    "website": "",
+    "code": "",
+    "takeaway": ""
+  },
+  {
     "kind": "news",
     "date": "2027-01-02",
     "category": "spatial",
