@@ -1,9 +1,15 @@
 {
-  "updated_at": "2027-01-01 09:33 HKT",
-  "latest_date": "2027-01-01",
+  "updated_at": "2027-01-02 08:31 HKT",
+  "latest_date": "2027-01-02",
   "total_papers": 66,
-  "total_news": 149,
+  "total_news": 166,
   "days": [
+    {
+      "date": "2027-01-02",
+      "papers_count": 0,
+      "news_count": 17,
+      "headline": "国产具身大模型与机器人产业链加速：流形空间获超 3 亿元融资、清华 XeeAGI 亮相、假肢厂切入灵巧手"
+    },
     {
       "date": "2027-01-01",
       "papers_count": 2,
